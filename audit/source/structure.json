@@ -1,0 +1,1587 @@
+{
+  "menus": [
+    {
+      "label": "Trading",
+      "href": "/trading/",
+      "items": [
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "CFDs",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 7,
+          "links": [
+            [
+              "Forex",
+              "/trading/forex/"
+            ],
+            [
+              "Commodities",
+              "/trading/commodities/"
+            ],
+            [
+              "Metals",
+              "/trading/metals/"
+            ],
+            [
+              "Indices",
+              "/trading/indices/"
+            ],
+            [
+              "Shares",
+              "/trading/shares/"
+            ],
+            [
+              "Cryptocurrencies",
+              "/trading/crypto/"
+            ],
+            [
+              "ETFs",
+              "/trading/etfs/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Platforms & Tools",
+      "href": "/platforms/",
+      "items": [
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "CFDs",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "Platforms",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-4 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 5,
+          "links": [
+            [
+              "ZERO App",
+              "/platforms/zero-app/"
+            ],
+            [
+              "TradingView",
+              "/platforms/trading-view/"
+            ],
+            [
+              "MetaTrader 5",
+              "/platforms/metatrader-5/"
+            ],
+            [
+              "MetaTrader 4",
+              "/platforms/metatrader-4/"
+            ],
+            [
+              "BlackArrow",
+              "/platforms/blackarrow/"
+            ]
+          ]
+        },
+        {
+          "0": "P",
+          "1": "mt-6 text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "Trading Tools",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-4 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 4,
+          "links": [
+            [
+              "Autochartist",
+              "/tools/autochartist/"
+            ],
+            [
+              "Economic Calendar",
+              "/tools/economic-calendar/"
+            ],
+            [
+              "Forex VPS",
+              "/tools/forex-vps/"
+            ],
+            [
+              "Pip Calculator",
+              "/tools/pip-calculator/"
+            ]
+          ]
+        },
+        {
+          "0": "P",
+          "1": "mt-6 text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "Copy & Social Trading",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-4 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 3,
+          "links": [
+            [
+              "Copy Trading",
+              "/tools/copy-trading/"
+            ],
+            [
+              "Social Trading",
+              "/tools/social-trading/"
+            ],
+            [
+              "PAMM",
+              "/tools/pamm/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/",
+      "items": [
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "CFDs",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 3,
+          "links": [
+            [
+              "Spreads",
+              "/pricing/spreads/"
+            ],
+            [
+              "Swap Rates",
+              "/pricing/swap-rates/"
+            ],
+            [
+              "Trading Hours",
+              "/pricing/trading-hours/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Accounts",
+      "href": "/accounts/",
+      "items": [
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "CFDs",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "P",
+          "1": "text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "Account Types",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-4 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 3,
+          "links": [
+            [
+              "Standard Account",
+              "/accounts/standard-account/"
+            ],
+            [
+              "Super Zero Account",
+              "/accounts/super-zero-account/"
+            ],
+            [
+              "Islamic Account",
+              "/accounts/islamic-account/"
+            ]
+          ]
+        },
+        {
+          "0": "P",
+          "1": "mt-6 text-[14px] leading-[1.2] text-(--Surface-Dark-200)",
+          "2": 0,
+          "text": "Manage Account",
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "mt-3 mb-4 h-px bg-(--ZERO-Gray-500)",
+          "2": 0,
+          "links": []
+        },
+        {
+          "0": "DIV",
+          "1": "flex flex-col gap-6",
+          "2": 2,
+          "links": [
+            [
+              "Deposit Funds",
+              "/accounts/deposit-funds/"
+            ],
+            [
+              "Withdraw Funds",
+              "/accounts/withdrawal-funds/"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Support",
+      "href": "/support/",
+      "items": [
+        {
+          "0": "DIV",
+          "1": "px-4",
+          "2": 6,
+          "links": [
+            [
+              "FAQ",
+              "/support/faq/"
+            ],
+            [
+              "Contact Us",
+              "/support/contact-us/"
+            ],
+            [
+              "Live Support",
+              "/support/live-support/"
+            ],
+            [
+              "Video Tutorials",
+              "/education/video-tutorials/"
+            ]
+          ]
+        },
+        {
+          "0": "DIV",
+          "1": "relative mt-5",
+          "2": 1,
+          "links": [
+            [
+              "Transfer to ZERO Markets",
+              "https://trader.zeromarkets.com/sessions/signin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About",
+      "href": "/about-us/",
+      "items": [
+        {
+          "0": "DIV",
+          "1": "px-4",
+          "2": 3,
+          "links": [
+            [
+              "Why ZERO Markets",
+              "/about-us/why-zero-markets/"
+            ],
+            [
+              "Partners",
+              "/about-us/partner/"
+            ],
+            [
+              "Regulation & Client Funds",
+              "/about-us/regulation-client-funds/"
+            ],
+            [
+              "Legal Documents",
+              "/about-us/legal-documents/"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "actions": [],
+  "panels": {
+    "trading": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": "flex gap-6",
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "DIV",
+                        "class": "flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "CFDs",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex flex-col gap-6",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "ForexCommoditiesMetalsIndices",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "SharesCryptocurrenciesETFs",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "hidden flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Shares",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "US StocksUS ETFsIPO Access",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "OptionsBank Sweep",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "platforms": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": "flex gap-6",
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "DIV",
+                        "class": "flex-3",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "CFDs",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex gap-6",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "PlatformsZERO AppTradingViewMetaTrader 5MetaTrader 4BlackArrow",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Trading ToolsAutochartistEconomic CalendarForex VPSPip Calculator",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Copy & Social TradingCopy TradingSocial TradingPAMM",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "hidden flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Shares",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "ZERO Invest AppBlackArrow Plus Prime",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pricing": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": "flex gap-6",
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "DIV",
+                        "class": "flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "CFDs",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "SpreadsSwap RatesTrading Hours",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "hidden flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Shares",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Subscription PlanTrading FeesFx",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "accounts": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": "flex gap-6",
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "DIV",
+                        "class": "flex-3",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "CFDs",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex gap-6",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Account TypesStandard AccountSuper Zero AccountIslamic Account",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Manage AccountDeposit FundsWithdraw Funds",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "hidden flex-2",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Shares",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Manage AccountLive Pricing Account",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "support": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": "flex gap-6",
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "DIV",
+                        "class": "flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Help Centre",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "FAQContact UsLive Support",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "P",
+                            "class": "text-[16px] leading-[1.2]",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "Education",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "text": "",
+                            "children": []
+                          },
+                          {
+                            "tag": "DIV",
+                            "class": "flex",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "DIV",
+                                "class": "flex flex-1 flex-col gap-6",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Video Tutorials",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "flex-1",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "DIV",
+                            "class": "relative",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "IMG",
+                                "class": null,
+                                "role": null,
+                                "href": null,
+                                "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fheader-support-bg.png&w=828&q=75",
+                                "text": "",
+                                "children": []
+                              },
+                              {
+                                "tag": "DIV",
+                                "class": "absolute inset-x-4 bottom-4",
+                                "role": null,
+                                "href": null,
+                                "src": null,
+                                "text": "Transfer to ZERO Markets",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "about": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[1fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": null,
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "P",
+                        "class": "text-[16px] leading-[1.2]",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "text": "Company",
+                        "children": []
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "text": "",
+                        "children": []
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "flex",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "DIV",
+                            "class": "flex flex-1 flex-col gap-6",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/why-zero-markets/",
+                                "src": null,
+                                "text": "Why ZERO Markets",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/partner/",
+                                "src": null,
+                                "text": "Partners",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/regulation-client-funds/",
+                                "src": null,
+                                "text": "Regulation & Client Funds",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/legal-documents/",
+                                "src": null,
+                                "text": "Legal Documents",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "locale": [
+      {
+        "tag": "DIV",
+        "class": "absolute top-10 left-0 grid w-full rounded-b-[20px] bg-[rgba(18,25,33,0.50)] transition-[grid-template-rows] duration-300 ease-in-out motion-reduce:transition-none grid-rows-[0fr]",
+        "role": null,
+        "href": null,
+        "src": null,
+        "children": [
+          {
+            "tag": "DIV",
+            "class": "overflow-hidden",
+            "role": null,
+            "href": null,
+            "src": null,
+            "children": [
+              {
+                "tag": "DIV",
+                "class": "max-h-[calc(100dvh-120px)] overflow-y-auto px-9 pt-15 pb-9",
+                "role": null,
+                "href": null,
+                "src": null,
+                "children": [
+                  {
+                    "tag": "DIV",
+                    "class": null,
+                    "role": null,
+                    "href": null,
+                    "src": null,
+                    "children": [
+                      {
+                        "tag": "P",
+                        "class": "text-[16px] leading-[1.2]",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "text": "Company",
+                        "children": []
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "mt-3 mb-6 h-px bg-(--ZERO-Gray-500)",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "text": "",
+                        "children": []
+                      },
+                      {
+                        "tag": "DIV",
+                        "class": "flex",
+                        "role": null,
+                        "href": null,
+                        "src": null,
+                        "children": [
+                          {
+                            "tag": "DIV",
+                            "class": "flex flex-1 flex-col gap-6",
+                            "role": null,
+                            "href": null,
+                            "src": null,
+                            "children": [
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/why-zero-markets/",
+                                "src": null,
+                                "text": "Why ZERO Markets",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/partner/",
+                                "src": null,
+                                "text": "Partners",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/regulation-client-funds/",
+                                "src": null,
+                                "text": "Regulation & Client Funds",
+                                "children": []
+                              },
+                              {
+                                "tag": "A",
+                                "class": "text-[14px] leading-[1.2] font-bold hover:text-(--Main-ZERO-Green---500)",
+                                "role": null,
+                                "href": "/about-us/legal-documents/",
+                                "src": null,
+                                "text": "Legal Documents",
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "locale": "<div class=\"relative\"><div class=\"flex h-12 w-[58px] cursor-pointer items-center justify-end\"><span class=\"text-[14px] font-bold\">EN</span><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" fill=\"none\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" class=\"[&amp;_path]:fill-current [&amp;_path]:stroke-current [&amp;_circle]:fill-current [&amp;_circle]:stroke-current [&amp;_rect]:fill-current [&amp;_rect]:stroke-current [&amp;_line]:stroke-current [&amp;_polyline]:stroke-current [&amp;_polygon]:fill-current [&amp;_polygon]:stroke-current [&amp;_ellipse]:fill-current [&amp;_ellipse]:stroke-current\"><path fill=\"#FAFAFA\" d=\"M11.625 14.913a.9.9 0 0 1-.325-.213l-4.6-4.6a.95.95 0 0 1-.275-.7q0-.425.275-.7a.95.95 0 0 1 .7-.275q.425 0 .7.275l3.9 3.9 3.9-3.9a.95.95 0 0 1 .7-.275q.425 0 .7.275a.95.95 0 0 1 .275.7.95.95 0 0 1-.275.7l-4.6 4.6q-.15.15-.325.213a1.1 1.1 0 0 1-.375.062q-.2 0-.375-.062\"></path></svg></div><div style=\"opacity: 1;\" class=\"absolute top-12 right-[-36px] w-[327px] pt-5 block\"><div class=\"flex flex-col gap-2 rounded-[20px] bg-(--Surface-Dark-700) p-3\"><div class=\"flex h-12 cursor-pointer items-center gap-3 rounded-[30px] px-4 bg-[#161F29]\"><img alt=\"English\" loading=\"lazy\" width=\"24\" height=\"24\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/assets/images/united-states.svg\"><span class=\"text-[14px] font-bold text-(--Surface-Light-900)\">English</span></div><div class=\"flex h-12 cursor-pointer items-center gap-3 rounded-[30px] px-4 \"><img alt=\"한국어\" loading=\"lazy\" width=\"24\" height=\"24\" decoding=\"async\" data-nimg=\"1\" style=\"color:transparent\" src=\"/assets/images/south-korea.svg\"><span class=\"text-[14px] font-bold text-(--Surface-Light-900)\">한국어</span></div></div></div></div>",
+  "heroAncestors": [
+    [
+      "DIV",
+      "grid h-full grid-cols-1 grid-rows-1 overflow-hidden rounded-[40px]",
+      2
+    ],
+    [
+      "DIV",
+      "relative ",
+      1
+    ],
+    [
+      "DIV",
+      "mx-auto px-7",
+      1
+    ]
+  ],
+  "hero": [
+    {
+      "tag": "DIV",
+      "class": "col-start-1 row-start-1 grid min-h-0 grid-cols-1 grid-rows-1",
+      "role": null,
+      "href": null,
+      "src": null,
+      "children": [
+        {
+          "tag": "IMG",
+          "class": "col-start-1 row-start-1 size-full min-h-0 object-cover visible",
+          "role": null,
+          "href": null,
+          "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-1.png&w=3840&q=75",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "IMG",
+          "class": "col-start-1 row-start-1 size-full min-h-0 object-cover invisible",
+          "role": null,
+          "href": null,
+          "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-2.png&w=3840&q=75",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "IMG",
+          "class": "col-start-1 row-start-1 size-full min-h-0 object-cover invisible",
+          "role": null,
+          "href": null,
+          "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-3.png&w=3840&q=75",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "IMG",
+          "class": "col-start-1 row-start-1 size-full min-h-0 object-cover invisible",
+          "role": null,
+          "href": null,
+          "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-4.png&w=3840&q=75",
+          "text": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "DIV",
+      "class": "relative z-1 col-start-1 row-start-1 h-full text-white",
+      "role": null,
+      "href": null,
+      "src": null,
+      "children": [
+        {
+          "tag": "DIV",
+          "class": "absolute top-[25%] left-5 flex w-[min(624px,50%)] flex-col gap-6 lg:left-10",
+          "role": null,
+          "href": null,
+          "src": null,
+          "children": [
+            {
+              "tag": "DIV",
+              "class": "grid grid-cols-1",
+              "role": null,
+              "href": null,
+              "src": null,
+              "children": [
+                {
+                  "tag": "H1",
+                  "class": "font-bold text-[48px] leading-[1.1] col-start-1 row-start-1 whitespace-pre-line text-white visible",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "text": "Trade Forex and CFDs Across Global Markets",
+                  "children": []
+                },
+                {
+                  "tag": "H1",
+                  "class": "font-bold text-[48px] leading-[1.1] col-start-1 row-start-1 whitespace-pre-line text-white invisible",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "text": "Regulation and Client Funds",
+                  "children": []
+                },
+                {
+                  "tag": "H1",
+                  "class": "font-bold text-[48px] leading-[1.1] col-start-1 row-start-1 whitespace-pre-line text-white invisible",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "text": "Flexible Funding Options",
+                  "children": []
+                },
+                {
+                  "tag": "H1",
+                  "class": "font-bold text-[48px] leading-[1.1] col-start-1 row-start-1 whitespace-pre-line text-white invisible",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "text": "Trade on Your Preferred Platform",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "DIV",
+              "class": "flex w-[424px] max-w-full flex-col gap-8",
+              "role": null,
+              "href": null,
+              "src": null,
+              "children": [
+                {
+                  "tag": "DIV",
+                  "class": "grid grid-cols-1",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "children": [
+                    {
+                      "tag": "P",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] col-start-1 row-start-1 w-[440px] max-w-full text-(--Surface-Light-0) lg:max-w-none lg:w-[560px] visible",
+                      "role": null,
+                      "href": null,
+                      "src": null,
+                      "children": [
+                        {
+                          "tag": "SUP",
+                          "class": null,
+                          "role": null,
+                          "href": null,
+                          "src": null,
+                          "children": [
+                            {
+                              "tag": "A",
+                              "class": null,
+                              "role": null,
+                              "href": "#home-footnote-1",
+                              "src": null,
+                              "text": "1",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "P",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] col-start-1 row-start-1 w-[440px] max-w-full text-(--Surface-Light-0) lg:max-w-none lg:w-[560px] invisible",
+                      "role": null,
+                      "href": null,
+                      "src": null,
+                      "text": "Learn about our regulatory framework, operating entities and client fund arrangements to make informed trading decisions.",
+                      "children": []
+                    },
+                    {
+                      "tag": "P",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] col-start-1 row-start-1 w-[440px] max-w-full text-(--Surface-Light-0) lg:max-w-none invisible",
+                      "role": null,
+                      "href": null,
+                      "src": null,
+                      "text": "Fund and withdraw using secure global and local payment methods",
+                      "children": []
+                    },
+                    {
+                      "tag": "P",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] col-start-1 row-start-1 w-[440px] max-w-full text-(--Surface-Light-0) lg:max-w-none invisible",
+                      "role": null,
+                      "href": null,
+                      "src": null,
+                      "text": "Choose from the ZERO Markets App, TradingView, MT5, MT4 and BlackArrow across desktop, web and mobile.",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "DIV",
+                  "class": "grid grid-cols-2 gap-2",
+                  "role": null,
+                  "href": null,
+                  "src": null,
+                  "children": [
+                    {
+                      "tag": "A",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] bg-(--ZERO-Green-500-Base) py-2 text-sm hover:bg-(--ZERO-Green-300) flex w-full px-4 leading-[1.2] text-(--ZERO-Gray-700-Base)",
+                      "role": null,
+                      "href": "https://trader.zeromarkets.com/sessions/signup",
+                      "src": null,
+                      "text": "Open account",
+                      "children": []
+                    },
+                    {
+                      "tag": "A",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-(--Main-ZERO-Green---500) py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) text-(--Main-ZERO-Surface-Light---200) flex w-full px-4 bg-white/5 leading-[1.2]",
+                      "role": null,
+                      "href": "https://trader.zeromarkets.com/sessions/signin",
+                      "src": null,
+                      "text": "Get a free demo",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "class": "absolute bottom-6 left-6 flex h-10 w-fit items-center gap-4 rounded-full bg-cover bg-center bg-no-repeat p-4",
+          "role": null,
+          "href": null,
+          "src": null,
+          "children": [
+            {
+              "tag": "BUTTON",
+              "class": "expand-click-area size-2 cursor-pointer rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white bg-(--ZERO-Green-500-Base)",
+              "role": "Trade Forex and CFDs Across Global Markets",
+              "href": null,
+              "src": null,
+              "text": "",
+              "children": []
+            },
+            {
+              "tag": "BUTTON",
+              "class": "expand-click-area size-2 cursor-pointer rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white bg-foreground",
+              "role": "Regulation and Client Funds Client Funds",
+              "href": null,
+              "src": null,
+              "text": "",
+              "children": []
+            },
+            {
+              "tag": "BUTTON",
+              "class": "expand-click-area size-2 cursor-pointer rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white bg-foreground",
+              "role": "Flexible Funding Options Options",
+              "href": null,
+              "src": null,
+              "text": "",
+              "children": []
+            },
+            {
+              "tag": "BUTTON",
+              "class": "expand-click-area size-2 cursor-pointer rounded-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white bg-foreground",
+              "role": "Trade on Your Preferred Platform Preferred Platform",
+              "href": null,
+              "src": null,
+              "text": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

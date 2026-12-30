@@ -1,0 +1,903 @@
+{
+  "origin": "https://www.zeromarkets.com",
+  "collectedAt": "2026-12-29T17:38:08.387Z",
+  "siteType": "Next.js server-rendered multi-page site with streamed HTML",
+  "routes": [
+    "/",
+    "/about-us/",
+    "/about-us/legal-documents/",
+    "/about-us/partner/",
+    "/about-us/regulation-client-funds/",
+    "/about-us/why-zero-markets/",
+    "/accounts/",
+    "/accounts/deposit-funds/",
+    "/accounts/islamic-account/",
+    "/accounts/standard-account/",
+    "/accounts/super-zero-account/",
+    "/accounts/withdrawal-funds/",
+    "/education/video-tutorials/",
+    "/platforms/",
+    "/platforms/blackarrow/",
+    "/platforms/metatrader-4/",
+    "/platforms/metatrader-5/",
+    "/platforms/trading-view/",
+    "/platforms/zero-app/",
+    "/pricing/",
+    "/pricing/spreads/",
+    "/pricing/swap-rates/",
+    "/pricing/trading-hours/",
+    "/support/",
+    "/support/contact-us/",
+    "/support/faq/",
+    "/support/live-support/",
+    "/tools/autochartist/",
+    "/tools/copy-trading/",
+    "/tools/economic-calendar/",
+    "/tools/forex-vps/",
+    "/tools/pamm/",
+    "/tools/pip-calculator/",
+    "/tools/social-trading/",
+    "/trading/",
+    "/trading/commodities/",
+    "/trading/crypto/",
+    "/trading/etfs/",
+    "/trading/forex/",
+    "/trading/indices/",
+    "/trading/metals/",
+    "/trading/shares/",
+    "/webtrader-5-login/",
+    "/webtrader-login/",
+    "/ko/",
+    "/ko/trading/",
+    "/ko/trading/forex/",
+    "/ko/trading/commodities/",
+    "/ko/trading/metals/",
+    "/ko/trading/indices/",
+    "/ko/trading/shares/",
+    "/ko/trading/crypto/",
+    "/ko/trading/etfs/",
+    "/ko/platforms/",
+    "/ko/platforms/zero-app/",
+    "/ko/platforms/trading-view/",
+    "/ko/platforms/metatrader-5/",
+    "/ko/platforms/metatrader-4/",
+    "/ko/platforms/blackarrow/",
+    "/ko/tools/autochartist/",
+    "/ko/tools/economic-calendar/",
+    "/ko/tools/forex-vps/",
+    "/ko/tools/pip-calculator/",
+    "/ko/tools/copy-trading/",
+    "/ko/tools/social-trading/",
+    "/ko/tools/pamm/",
+    "/ko/pricing/",
+    "/ko/pricing/spreads/",
+    "/ko/pricing/swap-rates/",
+    "/ko/pricing/trading-hours/",
+    "/ko/accounts/",
+    "/ko/accounts/standard-account/",
+    "/ko/accounts/super-zero-account/",
+    "/ko/accounts/islamic-account/",
+    "/ko/accounts/deposit-funds/",
+    "/ko/accounts/withdrawal-funds/",
+    "/ko/support/",
+    "/ko/support/faq/",
+    "/ko/support/contact-us/",
+    "/ko/support/live-support/",
+    "/ko/education/video-tutorials/",
+    "/ko/about-us/",
+    "/ko/about-us/why-zero-markets/",
+    "/ko/about-us/partner/",
+    "/ko/about-us/regulation-client-funds/",
+    "/ko/about-us/legal-documents/",
+    "/ko/webtrader-login/",
+    "/ko/webtrader-5-login/"
+  ],
+  "homeLinks": [
+    "https://www.zeromarkets.com/_next/static/chunks/2ynmnfm_nbnj6.css",
+    "https://www.zeromarkets.com/_next/static/chunks/0j7cf8jfxkoex.css",
+    "https://www.zeromarkets.com/_next/static/chunks/3ye9_jld242n5.css",
+    "https://www.zeromarkets.com/_next/static/chunks/32-fnq-n5tf75.js",
+    "https://www.zeromarkets.com/",
+    "https://www.zeromarkets.com/favicon.ico?favicon.2bzfx6dgtp-bi.ico",
+    "https://www.zeromarkets.com/trading/",
+    "https://www.zeromarkets.com/trading/forex/",
+    "https://www.zeromarkets.com/trading/commodities/",
+    "https://www.zeromarkets.com/trading/metals/",
+    "https://www.zeromarkets.com/trading/indices/",
+    "https://www.zeromarkets.com/trading/shares/",
+    "https://www.zeromarkets.com/trading/crypto/",
+    "https://www.zeromarkets.com/trading/etfs/",
+    "https://www.zeromarkets.com/platforms/",
+    "https://www.zeromarkets.com/platforms/zero-app/",
+    "https://www.zeromarkets.com/platforms/trading-view/",
+    "https://www.zeromarkets.com/platforms/metatrader-5/",
+    "https://www.zeromarkets.com/platforms/metatrader-4/",
+    "https://www.zeromarkets.com/platforms/blackarrow/",
+    "https://www.zeromarkets.com/tools/autochartist/",
+    "https://www.zeromarkets.com/tools/economic-calendar/",
+    "https://www.zeromarkets.com/tools/forex-vps/",
+    "https://www.zeromarkets.com/tools/pip-calculator/",
+    "https://www.zeromarkets.com/tools/copy-trading/",
+    "https://www.zeromarkets.com/tools/social-trading/",
+    "https://www.zeromarkets.com/tools/pamm/",
+    "https://www.zeromarkets.com/pricing/",
+    "https://www.zeromarkets.com/pricing/spreads/",
+    "https://www.zeromarkets.com/pricing/swap-rates/",
+    "https://www.zeromarkets.com/pricing/trading-hours/",
+    "https://www.zeromarkets.com/accounts/",
+    "https://www.zeromarkets.com/accounts/standard-account/",
+    "https://www.zeromarkets.com/accounts/super-zero-account/",
+    "https://www.zeromarkets.com/accounts/islamic-account/",
+    "https://www.zeromarkets.com/accounts/deposit-funds/",
+    "https://www.zeromarkets.com/accounts/withdrawal-funds/",
+    "https://www.zeromarkets.com/support/",
+    "https://www.zeromarkets.com/support/faq/",
+    "https://www.zeromarkets.com/support/contact-us/",
+    "https://www.zeromarkets.com/support/live-support/",
+    "https://www.zeromarkets.com/education/video-tutorials/",
+    "https://www.zeromarkets.com/about-us/",
+    "https://www.zeromarkets.com/about-us/why-zero-markets/",
+    "https://www.zeromarkets.com/about-us/partner/",
+    "https://www.zeromarkets.com/about-us/regulation-client-funds/",
+    "https://www.zeromarkets.com/about-us/legal-documents/",
+    "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf",
+    "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf"
+  ],
+  "sourceScripts": [
+    "https://www.zeromarkets.com/_next/static/chunks/241ydzd665dah.js",
+    "https://www.zeromarkets.com/_next/static/chunks/3q5ijnukgu_v9.js",
+    "https://www.zeromarkets.com/_next/static/chunks/1w7nxw5qkwodb.js",
+    "https://www.zeromarkets.com/_next/static/chunks/0xrxfzomj1d45.js",
+    "https://www.zeromarkets.com/_next/static/chunks/1xsg9ynyg077e.js",
+    "https://www.zeromarkets.com/_next/static/chunks/turbopack-1pf5o3njdx1k_.js",
+    "https://www.zeromarkets.com/_next/static/chunks/2j39kq65w7uah.js",
+    "https://www.zeromarkets.com/_next/static/chunks/15gs7rdudq-gq.js",
+    "https://www.zeromarkets.com/_next/static/chunks/2q2z6tdwgbnu5.js",
+    "https://www.zeromarkets.com/_next/static/chunks/3y1wruhow6r4x.js",
+    "https://www.zeromarkets.com/_next/static/chunks/3cyg3_f4urqan.js",
+    "https://www.zeromarkets.com/_next/static/chunks/3wiqyqjbx_45p.js",
+    "https://www.zeromarkets.com/_next/static/chunks/1953mfknd6q5y.js",
+    "https://www.zeromarkets.com/_next/static/chunks/2d5i2nnxpeqtd.js",
+    "https://www.zeromarkets.com/_next/static/chunks/3ee0c9cac1mlu.js",
+    "https://www.zeromarkets.com/_next/static/chunks/344ge-i9zzcup.js",
+    "https://www.zeromarkets.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+    "https://www.zeromarkets.com/_next/static/chunks/32-fnq-n5tf75.js"
+  ],
+  "homeImages": [
+    "https://www.zeromarkets.com/assets/images/zeromarkets.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fheader-support-bg.png&w=3840&q=75",
+    "https://www.zeromarkets.com/assets/images/united-states.svg",
+    "https://www.zeromarkets.com/assets/images/south-korea.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-1.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-2.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-3.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-4.png&w=3840&q=75",
+    "https://www.zeromarkets.com/assets/images/homepage/trustpilot/stars.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/trustpilot/logo.svg",
+    "https://www.zeromarkets.com/assets/images/check-circle.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fapple-store.png&w=384&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fgoogle-play.png&w=384&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fphone-1.png&w=384&q=75",
+    "https://www.zeromarkets.com/assets/images/markets/overview/icon-currency-exchange.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fforex.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcommodities.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fmetals.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Findices.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fshares.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcropto.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fetfs.png&w=3840&q=75",
+    "https://www.zeromarkets.com/assets/images/get-start/register.svg",
+    "https://www.zeromarkets.com/assets/images/get-start/savings.svg",
+    "https://www.zeromarkets.com/assets/images/get-start/platform.svg",
+    "https://www.zeromarkets.com/assets/images/get-start/rocket.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-google-pay-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-apple-pay-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-bank-transfer-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-visa-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-mastercard-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-neteller-card.png&w=3840&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fmobile%2Fdownload-app-phone-mockup.png&w=3840&q=75",
+    "https://www.zeromarkets.com/assets/images/homepage/download-app-apple-store.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/download-app-google-play.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdownload-app-phone.0io_im1u14vva.png&w=1920&q=75",
+    "https://www.zeromarkets.com/assets/images/asterisk.svg",
+    "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+    "https://www.zeromarkets.com/assets/images/arrow-back.svg",
+    "https://www.zeromarkets.com/assets/images/arrow-forward.svg",
+    "https://www.zeromarkets.com/assets/images/platforms/zero-app/icon-arrow-right.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/platforms/zero.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/platforms/tradingview.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/platforms/mt5.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/platforms/mt4.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/platforms/blackarrow.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/live-chat-headset.svg",
+    "https://www.zeromarkets.com/assets/images/homepage/live-chat-send.svg",
+    "https://www.zeromarkets.com/assets/images/support_agent.svg",
+    "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+    "https://www.zeromarkets.com/assets/images/help.svg",
+    "https://www.zeromarkets.com/assets/images/notification.svg",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FInstagram.png&w=48&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FFacebook.png&w=48&q=75",
+    "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FX.png&w=48&q=75",
+    "https://www.zeromarkets.com/assets/images/Whatsapp.svg",
+    "https://www.zeromarkets.com/assets/images/Youtube.svg"
+  ],
+  "files": [
+    {
+      "url": "https://www.zeromarkets.com/",
+      "localPath": "audit/source/home.html",
+      "status": 200,
+      "type": "text/html"
+    },
+    {
+      "url": "https://www.zeromarkets.com/robots.txt",
+      "localPath": "audit/source/robots.txt",
+      "status": 200,
+      "type": "text/plain"
+    },
+    {
+      "url": "https://www.zeromarkets.com/sitemaps/global-index.xml",
+      "localPath": "audit/source/global-index.xml",
+      "status": 200,
+      "type": "application/xml"
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/2ynmnfm_nbnj6.css",
+      "localPath": "audit/source/2ynmnfm_nbnj6.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 4038
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/0j7cf8jfxkoex.css",
+      "localPath": "audit/source/0j7cf8jfxkoex.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 2203
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3ye9_jld242n5.css",
+      "localPath": "audit/source/3ye9_jld242n5.css",
+      "status": 200,
+      "type": "text/css",
+      "bytes": 217838
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/241ydzd665dah.js",
+      "localPath": "audit/source/chunks/241ydzd665dah.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 33443
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3q5ijnukgu_v9.js",
+      "localPath": "audit/source/chunks/3q5ijnukgu_v9.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 24786
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/1w7nxw5qkwodb.js",
+      "localPath": "audit/source/chunks/1w7nxw5qkwodb.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 227391
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/0xrxfzomj1d45.js",
+      "localPath": "audit/source/chunks/0xrxfzomj1d45.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 160621
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/1xsg9ynyg077e.js",
+      "localPath": "audit/source/chunks/1xsg9ynyg077e.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 242478
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/turbopack-1pf5o3njdx1k_.js",
+      "localPath": "audit/source/chunks/turbopack-1pf5o3njdx1k_.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 10883
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/2j39kq65w7uah.js",
+      "localPath": "audit/source/chunks/2j39kq65w7uah.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 14408
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/15gs7rdudq-gq.js",
+      "localPath": "audit/source/chunks/15gs7rdudq-gq.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 20838
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/2q2z6tdwgbnu5.js",
+      "localPath": "audit/source/chunks/2q2z6tdwgbnu5.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 28060
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3y1wruhow6r4x.js",
+      "localPath": "audit/source/chunks/3y1wruhow6r4x.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 30485
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3cyg3_f4urqan.js",
+      "localPath": "audit/source/chunks/3cyg3_f4urqan.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 29516
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3wiqyqjbx_45p.js",
+      "localPath": "audit/source/chunks/3wiqyqjbx_45p.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 8649
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/1953mfknd6q5y.js",
+      "localPath": "audit/source/chunks/1953mfknd6q5y.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 34755
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/2d5i2nnxpeqtd.js",
+      "localPath": "audit/source/chunks/2d5i2nnxpeqtd.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 38842
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/3ee0c9cac1mlu.js",
+      "localPath": "audit/source/chunks/3ee0c9cac1mlu.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 41098
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/344ge-i9zzcup.js",
+      "localPath": "audit/source/chunks/344ge-i9zzcup.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 54026
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/0cz1d0mv5g_q7.js",
+      "localPath": "audit/source/chunks/0cz1d0mv5g_q7.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 112594
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/chunks/32-fnq-n5tf75.js",
+      "localPath": "audit/source/chunks/32-fnq-n5tf75.js",
+      "status": 200,
+      "type": "text/javascript",
+      "bytes": 18358
+    },
+    {
+      "url": "https://www.zeromarkets.com/sitemaps/global-en.xml",
+      "localPath": "audit/source/global-en.xml",
+      "status": 200,
+      "type": "application/xml; charset=utf-8",
+      "bytes": 4998
+    },
+    {
+      "url": "https://www.zeromarkets.com/sitemaps/global-ko.xml",
+      "localPath": "audit/source/global-ko.xml",
+      "status": 200,
+      "type": "application/xml; charset=utf-8",
+      "bytes": 3238
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-Light.2r2gu4_qfln--.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-Light.2r2gu4_qfln--.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94796
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-Regular.1p-mmrhu0fns9.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-Regular.1p-mmrhu0fns9.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94764
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-Medium.3_bsgfgzhbdr_.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-Medium.3_bsgfgzhbdr_.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94816
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-SemiBold.16fbpu7em0ovz.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-SemiBold.16fbpu7em0ovz.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94848
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-Bold.2nt9sanoab1oy.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-Bold.2nt9sanoab1oy.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94784
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/static/media/PlusJakartaSans-ExtraBold.0wvcziriurml1.ttf",
+      "localPath": "site/assets/fonts/PlusJakartaSans-ExtraBold.0wvcziriurml1.ttf",
+      "status": 200,
+      "type": "font/ttf",
+      "bytes": 94784
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/zeromarkets.svg",
+      "localPath": "site/assets/images/zeromarkets.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 5189
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/united-states.svg",
+      "localPath": "site/assets/images/united-states.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2237
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/south-korea.svg",
+      "localPath": "site/assets/images/south-korea.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2658
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/trustpilot/stars.svg",
+      "localPath": "site/assets/images/stars.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1599
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/trustpilot/logo.svg",
+      "localPath": "site/assets/images/logo.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 8240
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/homepage-banner-carousel-btn-bg.png",
+      "localPath": "site/assets/images/homepage-banner-carousel-btn-bg.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 2928
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/check-circle.svg",
+      "localPath": "site/assets/images/check-circle.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1645
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/square-1.png",
+      "localPath": "site/assets/images/square-1.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 37164
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/markets/overview/icon-currency-exchange.svg",
+      "localPath": "site/assets/images/icon-currency-exchange.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 4480
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/step-banner.png",
+      "localPath": "site/assets/images/step-banner.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 482697
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/get-start/glow.png",
+      "localPath": "site/assets/images/glow.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 110090
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/homepage/fund-account-bg.png",
+      "localPath": "site/assets/images/fund-account-bg.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 1032791
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/get-start/register.svg",
+      "localPath": "site/assets/images/register.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2517
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/get-start/savings.svg",
+      "localPath": "site/assets/images/savings.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 3153
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/get-start/platform.svg",
+      "localPath": "site/assets/images/platform.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2796
+    },
+    {
+      "url": "https://www.zeromarkets.com/assets/images/get-start/rocket.svg",
+      "localPath": "site/assets/images/rocket.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 3677
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fheader-support-bg.png&w=640&q=75",
+      "localPath": "site/assets/images/header-support-bg.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 36336
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fapple-store.png&w=256&q=75",
+      "localPath": "site/assets/images/apple-store.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 6808
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fgoogle-play.png&w=256&q=75",
+      "localPath": "site/assets/images/google-play.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 6892
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fphone-1.png&w=256&q=75",
+      "localPath": "site/assets/images/phone-1.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 9904
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-1.png&w=640&q=75",
+      "localPath": "site/assets/hero/homepage-banner-1-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 8422
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-1.png&w=1080&q=75",
+      "localPath": "site/assets/hero/homepage-banner-1-1080.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 18000
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-1.png&w=1920&q=75",
+      "localPath": "site/assets/hero/homepage-banner-1-1920.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 44182
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-2.png&w=640&q=75",
+      "localPath": "site/assets/hero/homepage-banner-2-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 12464
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-2.png&w=1080&q=75",
+      "localPath": "site/assets/hero/homepage-banner-2-1080.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 25212
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-2.png&w=1920&q=75",
+      "localPath": "site/assets/hero/homepage-banner-2-1920.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 49596
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-3.png&w=640&q=75",
+      "localPath": "site/assets/hero/homepage-banner-3-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 9370
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-3.png&w=1080&q=75",
+      "localPath": "site/assets/hero/homepage-banner-3-1080.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 18358
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-3.png&w=1920&q=75",
+      "localPath": "site/assets/hero/homepage-banner-3-1920.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 39830
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-4.png&w=640&q=75",
+      "localPath": "site/assets/hero/homepage-banner-4-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 18180
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-4.png&w=1080&q=75",
+      "localPath": "site/assets/hero/homepage-banner-4-1080.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 41994
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fhomepage-banner-4.png&w=1920&q=75",
+      "localPath": "site/assets/hero/homepage-banner-4-1920.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 98544
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fforex.png&w=384&q=75",
+      "localPath": "site/assets/markets/forex-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 8210
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fforex.png&w=640&q=75",
+      "localPath": "site/assets/markets/forex-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 17352
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fforex.png&w=750&q=75",
+      "localPath": "site/assets/markets/forex-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 21556
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcommodities.png&w=384&q=75",
+      "localPath": "site/assets/markets/commodities-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 10188
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcommodities.png&w=640&q=75",
+      "localPath": "site/assets/markets/commodities-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 19278
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcommodities.png&w=750&q=75",
+      "localPath": "site/assets/markets/commodities-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 23274
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fmetals.png&w=384&q=75",
+      "localPath": "site/assets/markets/metals-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 6110
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fmetals.png&w=640&q=75",
+      "localPath": "site/assets/markets/metals-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 11248
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fmetals.png&w=750&q=75",
+      "localPath": "site/assets/markets/metals-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 13360
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Findices.png&w=384&q=75",
+      "localPath": "site/assets/markets/indices-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 7538
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Findices.png&w=640&q=75",
+      "localPath": "site/assets/markets/indices-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 15406
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Findices.png&w=750&q=75",
+      "localPath": "site/assets/markets/indices-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 19092
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fshares.png&w=384&q=75",
+      "localPath": "site/assets/markets/shares-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 6748
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fshares.png&w=640&q=75",
+      "localPath": "site/assets/markets/shares-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 13458
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fshares.png&w=750&q=75",
+      "localPath": "site/assets/markets/shares-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 16418
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcropto.png&w=384&q=75",
+      "localPath": "site/assets/markets/cropto-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 7562
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcropto.png&w=640&q=75",
+      "localPath": "site/assets/markets/cropto-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 15962
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fcropto.png&w=750&q=75",
+      "localPath": "site/assets/markets/cropto-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 20030
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fetfs.png&w=384&q=75",
+      "localPath": "site/assets/markets/etfs-384.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 6432
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fetfs.png&w=640&q=75",
+      "localPath": "site/assets/markets/etfs-640.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 13196
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fmarkets%2Foverview%2Fetfs.png&w=750&q=75",
+      "localPath": "site/assets/markets/etfs-750.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 16542
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-google-pay-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/google-pay-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1500
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-google-pay-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/google-pay-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1168
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-apple-pay-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/apple-pay-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1396
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-apple-pay-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/apple-pay-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1034
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-bank-transfer-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/bank-transfer-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1176
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-bank-transfer-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/bank-transfer-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 996
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-visa-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/visa-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1480
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-visa-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/visa-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1204
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-mastercard-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/mastercard-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1272
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-mastercard-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/mastercard-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1074
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-neteller-card.png&w=96&q=75",
+      "localPath": "site/assets/payments/neteller-96.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1216
+    },
+    {
+      "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-neteller-card.png&w=128&q=75",
+      "localPath": "site/assets/payments/neteller-128.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1082
+    }
+  ]
+}

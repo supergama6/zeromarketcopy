@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="mauritius" clip-path="url(#clip0_0_234)">
+<path id="Vector" d="M1.21582 5.21739L9.99992 6.08696L18.784 5.21739C17.088 2.10895 13.7904 6.35783e-06 9.99992 6.35783e-06C6.20949 6.35783e-06 2.91187 2.10895 1.21582 5.21739V5.21739Z" fill="#D80027"/>
+<path id="Vector_2" d="M1.2159 14.7826L10 15.6522L18.7841 14.7826C19.5593 13.3619 20 11.7324 20 9.99998L10 9.13041L0 9.99998C0 11.7324 0.440742 13.3619 1.2159 14.7826Z" fill="#FFDA44"/>
+<path id="Vector_3" d="M1.2159 5.21729C0.440742 6.63803 0 8.26749 0 9.99991H20C20 8.26749 19.5593 6.63803 18.7841 5.21729H10H1.2159Z" fill="#0052B4"/>
+<path id="Vector_4" d="M9.99992 20C13.7904 20 17.088 17.891 18.784 14.7826H1.21582C2.91187 17.891 6.20949 20 9.99992 20Z" fill="#6DA544"/>
+</g>
+<defs>
+<clipPath id="clip0_0_234">
+<rect width="20" height="20" fill="white"/>
+</clipPath>
+</defs>
+</svg>

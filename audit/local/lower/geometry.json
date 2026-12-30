@@ -1,0 +1,2170 @@
+{
+  "desktop": {
+    "app": {
+      "rect": {
+        "x": 60,
+        "y": 139.71875,
+        "width": 1320,
+        "height": 620,
+        "top": 139.71875,
+        "right": 1380,
+        "bottom": 759.71875,
+        "left": 60
+      },
+      "classes": "download-app__layout",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "download-app__background",
+          "rect": {
+            "x": 60,
+            "y": 286.71875,
+            "width": 1319.984375,
+            "height": 400.015625,
+            "top": 286.71875,
+            "right": 1379.984375,
+            "bottom": 686.734375,
+            "left": 60
+          },
+          "background": "url(\"http://127.0.0.1:4197/assets/home-lower/app-background.png\")"
+        },
+        {
+          "tag": "PICTURE",
+          "classes": "download-app__phone",
+          "rect": {
+            "x": 796.03125,
+            "y": 195.703125,
+            "width": 380.015625,
+            "height": 508.015625,
+            "top": 195.703125,
+            "right": 1176.046875,
+            "bottom": 703.71875,
+            "left": 796.03125
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "download-app__copy",
+          "rect": {
+            "x": 60,
+            "y": 393.140625,
+            "width": 736.03125,
+            "height": 187.15625,
+            "top": 393.140625,
+            "right": 796.03125,
+            "bottom": 580.296875,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Take the markets with you"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        }
+      ],
+      "images": [
+        {
+          "alt": "ZERO Markets app trading chart on iPhone",
+          "url": "http://127.0.0.1:4197/assets/home-lower/app-phone.webp",
+          "ok": true
+        },
+        {
+          "alt": "Download on the App Store",
+          "url": "http://127.0.0.1:4197/assets/home-lower/apple-store.svg",
+          "ok": true
+        },
+        {
+          "alt": "Get it on Google Play",
+          "url": "http://127.0.0.1:4197/assets/home-lower/google-play.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "plans": {
+      "rect": {
+        "x": 12,
+        "y": 86.71875,
+        "width": 1416,
+        "height": 726.75,
+        "top": 86.71875,
+        "right": 1428,
+        "bottom": 813.46875,
+        "left": 12
+      },
+      "classes": "trading-plans lower-inset",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "lower-eyebrow",
+          "rect": {
+            "x": 60,
+            "y": 86.71875,
+            "width": 1320,
+            "height": 16.796875,
+            "top": 86.71875,
+            "right": 1380,
+            "bottom": 103.515625,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "lower-title lower-title--center",
+          "rect": {
+            "x": 60,
+            "y": 123.515625,
+            "width": 1320,
+            "height": 39.59375,
+            "top": 123.515625,
+            "right": 1380,
+            "bottom": 163.109375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "trading-plans__frame",
+          "rect": {
+            "x": 60,
+            "y": 227.109375,
+            "width": 1320,
+            "height": 586.359375,
+            "top": 227.109375,
+            "right": 1380,
+            "bottom": 813.46875,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading plans tailored to you",
+        "Demo",
+        "Standard",
+        "Super Zero"
+      ],
+      "links": [
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "platforms": {
+      "rect": {
+        "x": 0,
+        "y": 51.46875,
+        "width": 1440,
+        "height": 796.390625,
+        "top": 51.46875,
+        "right": 1440,
+        "bottom": 847.859375,
+        "left": 0
+      },
+      "classes": "platform-showcase",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "platform-showcase__header",
+          "rect": {
+            "x": 60,
+            "y": 151.46875,
+            "width": 1320,
+            "height": 156.390625,
+            "top": 151.46875,
+            "right": 1380,
+            "bottom": 307.859375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "platform-showcase__track lower-carousel__track",
+          "rect": {
+            "x": 60,
+            "y": 331.859375,
+            "width": 1320,
+            "height": 360,
+            "top": 331.859375,
+            "right": 1380,
+            "bottom": 691.859375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "lower-carousel__controls",
+          "rect": {
+            "x": 60,
+            "y": 707.859375,
+            "width": 1320,
+            "height": 40,
+            "top": 707.859375,
+            "right": 1380,
+            "bottom": 747.859375,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trade on your preferred platform",
+        "ZERO Markets App",
+        "TradingView",
+        "MetaTrader 5 ( MT5)",
+        "MetaTrader 4 (MT4)",
+        "BlackArrow"
+      ],
+      "links": [
+        {
+          "text": "Compare platforms",
+          "url": "http://127.0.0.1:4197/platforms/"
+        },
+        {
+          "text": "ZERO Markets AppTrade and manage your positions on iOS and Android.",
+          "url": "http://127.0.0.1:4197/platforms/zero-app/"
+        },
+        {
+          "text": "TradingViewAdvanced charting and direct trading from your ZERO Markets account.",
+          "url": "http://127.0.0.1:4197/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5 ( MT5)Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4 (MT4)The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrowInstitutional-grade tools and automation in one customisable trading platform.",
+          "url": "http://127.0.0.1:4197/platforms/blackarrow/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-zero.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-tradingview.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-mt5.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-mt4.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-blackarrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "chat": {
+      "rect": {
+        "x": 12,
+        "y": 102.859375,
+        "width": 1416,
+        "height": 797,
+        "top": 102.859375,
+        "right": 1428,
+        "bottom": 899.859375,
+        "left": 12
+      },
+      "classes": "home-chat lower-inset",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-chat__frame",
+          "rect": {
+            "x": 60,
+            "y": 192.859375,
+            "width": 1320,
+            "height": 617,
+            "top": 192.859375,
+            "right": 1380,
+            "bottom": 809.859375,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "We speak your language!",
+        "ZERO Markets"
+      ],
+      "links": [
+        {
+          "text": "Live chat now",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        },
+        {
+          "text": "Type your message",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/chat-headset.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/chat-send.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "demo": {
+      "rect": {
+        "x": 12,
+        "y": 204.859375,
+        "width": 1416,
+        "height": 490,
+        "top": 204.859375,
+        "right": 1428,
+        "bottom": 694.859375,
+        "left": 12
+      },
+      "classes": "demo-callout lower-inset",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "demo-callout__banner",
+          "rect": {
+            "x": 60,
+            "y": 204.859375,
+            "width": 1320,
+            "height": 490,
+            "top": 204.859375,
+            "right": 1380,
+            "bottom": 694.859375,
+            "left": 60
+          },
+          "background": "url(\"http://127.0.0.1:4197/assets/home-lower/demo-background.png\")"
+        }
+      ],
+      "headings": [
+        "New to trading?"
+      ],
+      "links": [
+        {
+          "text": "Open account",
+          "url": "https://trader.zeromarkets.com/sessions/signup"
+        },
+        {
+          "text": "Free demo",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [],
+      "widgets": []
+    },
+    "reviews": {
+      "rect": {
+        "x": 12,
+        "y": 393.859375,
+        "width": 1416,
+        "height": 506.390625,
+        "top": 393.859375,
+        "right": 1428,
+        "bottom": 900.25,
+        "left": 12
+      },
+      "classes": "home-reviews",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "lower-eyebrow",
+          "rect": {
+            "x": 12,
+            "y": 393.859375,
+            "width": 1416,
+            "height": 16.796875,
+            "top": 393.859375,
+            "right": 1428,
+            "bottom": 410.65625,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "lower-title lower-title--center",
+          "rect": {
+            "x": 12,
+            "y": 430.65625,
+            "width": 1416,
+            "height": 39.59375,
+            "top": 430.65625,
+            "right": 1428,
+            "bottom": 470.25,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "home-reviews__track lower-carousel__track",
+          "rect": {
+            "x": 0,
+            "y": 510.25,
+            "width": 1440,
+            "height": 390,
+            "top": 510.25,
+            "right": 1440,
+            "bottom": 900.25,
+            "left": 0
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trusted by our community"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "footer": {
+      "rect": {
+        "x": 12,
+        "y": -201.390625,
+        "width": 1416,
+        "height": 1303.34375,
+        "top": -201.390625,
+        "right": 1428,
+        "bottom": 1101.953125,
+        "left": 12
+      },
+      "classes": "home-footer",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-footer__panel",
+          "rect": {
+            "x": 12,
+            "y": -201.390625,
+            "width": 1416,
+            "height": 854.59375,
+            "top": -201.390625,
+            "right": 1428,
+            "bottom": 653.203125,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "home-footer__legal",
+          "rect": {
+            "x": 12,
+            "y": 653.203125,
+            "width": 1416,
+            "height": 448.75,
+            "top": 653.203125,
+            "right": 1428,
+            "bottom": 1101.953125,
+            "left": 12
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading",
+        "Platforms & Tools",
+        "Pricing",
+        "Accounts",
+        "Support",
+        "About"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "http://127.0.0.1:4197/"
+        },
+        {
+          "text": "Trading",
+          "url": "http://127.0.0.1:4197/trading/"
+        },
+        {
+          "text": "Forex",
+          "url": "http://127.0.0.1:4197/trading/forex/"
+        },
+        {
+          "text": "Commodities",
+          "url": "http://127.0.0.1:4197/trading/commodities/"
+        },
+        {
+          "text": "Metals",
+          "url": "http://127.0.0.1:4197/trading/metals/"
+        },
+        {
+          "text": "Indices",
+          "url": "http://127.0.0.1:4197/trading/indices/"
+        },
+        {
+          "text": "Shares",
+          "url": "http://127.0.0.1:4197/trading/shares/"
+        },
+        {
+          "text": "Cryptocurrencies",
+          "url": "http://127.0.0.1:4197/trading/crypto/"
+        },
+        {
+          "text": "ETFs",
+          "url": "http://127.0.0.1:4197/trading/etfs/"
+        },
+        {
+          "text": "Platforms & Tools",
+          "url": "http://127.0.0.1:4197/platforms/"
+        },
+        {
+          "text": "ZERO Markets App",
+          "url": "http://127.0.0.1:4197/platforms/zero-app/"
+        },
+        {
+          "text": "TradingView",
+          "url": "http://127.0.0.1:4197/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrow",
+          "url": "http://127.0.0.1:4197/platforms/blackarrow/"
+        },
+        {
+          "text": "Autochartist",
+          "url": "http://127.0.0.1:4197/tools/autochartist/"
+        },
+        {
+          "text": "Economic Calendar",
+          "url": "http://127.0.0.1:4197/tools/economic-calendar/"
+        },
+        {
+          "text": "Forex VPS",
+          "url": "http://127.0.0.1:4197/tools/forex-vps/"
+        },
+        {
+          "text": "Pip Calculator",
+          "url": "http://127.0.0.1:4197/tools/pip-calculator/"
+        },
+        {
+          "text": "Copy Trading",
+          "url": "http://127.0.0.1:4197/tools/copy-trading/"
+        },
+        {
+          "text": "Social Trading",
+          "url": "http://127.0.0.1:4197/tools/social-trading/"
+        },
+        {
+          "text": "PAMM",
+          "url": "http://127.0.0.1:4197/tools/pamm/"
+        },
+        {
+          "text": "Pricing",
+          "url": "http://127.0.0.1:4197/pricing/"
+        },
+        {
+          "text": "Spreads",
+          "url": "http://127.0.0.1:4197/pricing/spreads/"
+        },
+        {
+          "text": "Swap Rates",
+          "url": "http://127.0.0.1:4197/pricing/swap-rates/"
+        },
+        {
+          "text": "Trading Hours",
+          "url": "http://127.0.0.1:4197/pricing/trading-hours/"
+        },
+        {
+          "text": "Accounts",
+          "url": "http://127.0.0.1:4197/accounts/"
+        },
+        {
+          "text": "Standard Account",
+          "url": "http://127.0.0.1:4197/accounts/standard-account/"
+        },
+        {
+          "text": "Super Zero Account",
+          "url": "http://127.0.0.1:4197/accounts/super-zero-account/"
+        },
+        {
+          "text": "Islamic Account",
+          "url": "http://127.0.0.1:4197/accounts/islamic-account/"
+        },
+        {
+          "text": "Deposit Funds",
+          "url": "http://127.0.0.1:4197/accounts/deposit-funds/"
+        },
+        {
+          "text": "Withdraw Funds",
+          "url": "http://127.0.0.1:4197/accounts/withdrawal-funds/"
+        },
+        {
+          "text": "Support",
+          "url": "http://127.0.0.1:4197/support/"
+        },
+        {
+          "text": "FAQ",
+          "url": "http://127.0.0.1:4197/support/faq/"
+        },
+        {
+          "text": "Contact Us",
+          "url": "http://127.0.0.1:4197/support/contact-us/"
+        },
+        {
+          "text": "Live Support",
+          "url": "http://127.0.0.1:4197/support/live-support/"
+        },
+        {
+          "text": "Video Tutorials",
+          "url": "http://127.0.0.1:4197/education/video-tutorials/"
+        },
+        {
+          "text": "About",
+          "url": "http://127.0.0.1:4197/about-us/"
+        },
+        {
+          "text": "Why ZERO Markets",
+          "url": "http://127.0.0.1:4197/about-us/why-zero-markets/"
+        },
+        {
+          "text": "Partners",
+          "url": "http://127.0.0.1:4197/about-us/partner/"
+        },
+        {
+          "text": "Regulation & Client Funds",
+          "url": "http://127.0.0.1:4197/about-us/regulation-client-funds/"
+        },
+        {
+          "text": "Legal Documents",
+          "url": "http://127.0.0.1:4197/about-us/legal-documents/"
+        },
+        {
+          "text": "",
+          "url": "https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt"
+        },
+        {
+          "text": "",
+          "url": "https://www.facebook.com/ZeroMarkets"
+        },
+        {
+          "text": "",
+          "url": "https://x.com/ZEROmarkets"
+        },
+        {
+          "text": "",
+          "url": "https://api.whatsapp.com/send?phone=61493062952"
+        },
+        {
+          "text": "",
+          "url": "https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ"
+        },
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        },
+        {
+          "text": "Client Agreement",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf"
+        },
+        {
+          "text": "Privacy policy",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf"
+        }
+      ],
+      "images": [
+        {
+          "alt": "zeromarkets",
+          "url": "http://127.0.0.1:4197/assets/images/zeromarkets.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-instagram.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-facebook.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-x.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-whatsapp.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-youtube.svg",
+          "ok": true
+        },
+        {
+          "alt": "Download on the App Store",
+          "url": "http://127.0.0.1:4197/assets/images/apple-store.webp",
+          "ok": true
+        },
+        {
+          "alt": "Get it on Google Play",
+          "url": "http://127.0.0.1:4197/assets/images/google-play.webp",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "resources": {
+      "rect": {
+        "x": 12,
+        "y": 328.25,
+        "width": 1416,
+        "height": 244.359375,
+        "top": 328.25,
+        "right": 1428,
+        "bottom": 572.609375,
+        "left": 12
+      },
+      "classes": "home-resources",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-resources__grid",
+          "rect": {
+            "x": 24,
+            "y": 340.25,
+            "width": 1392,
+            "height": 220.359375,
+            "top": 340.25,
+            "right": 1416,
+            "bottom": 560.609375,
+            "left": 24
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "24/5 Support",
+        "Got any questions?",
+        "Market analysis"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-support.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-help.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-news.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "errors": []
+  },
+  "mobile": {
+    "app": {
+      "rect": {
+        "x": 16,
+        "y": 80.203125,
+        "width": 358,
+        "height": 683.890625,
+        "top": 80.203125,
+        "right": 374,
+        "bottom": 764.09375,
+        "left": 16
+      },
+      "classes": "download-app__layout",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "download-app__background",
+          "rect": {
+            "x": 16,
+            "y": 205.203125,
+            "width": 358,
+            "height": 528.890625,
+            "top": 205.203125,
+            "right": 374,
+            "bottom": 734.09375,
+            "left": 16
+          },
+          "background": "url(\"http://127.0.0.1:4197/assets/home-lower/app-background-mobile.png\")"
+        },
+        {
+          "tag": "PICTURE",
+          "classes": "download-app__phone",
+          "rect": {
+            "x": 23.5,
+            "y": 50.203125,
+            "width": 343,
+            "height": 420.703125,
+            "top": 50.203125,
+            "right": 366.5,
+            "bottom": 470.90625,
+            "left": 23.5
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "download-app__copy",
+          "rect": {
+            "x": 16,
+            "y": 504.90625,
+            "width": 358,
+            "height": 205.1875,
+            "top": 504.90625,
+            "right": 374,
+            "bottom": 710.09375,
+            "left": 16
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Take the markets with you"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        }
+      ],
+      "images": [
+        {
+          "alt": "ZERO Markets app trading chart on iPhone",
+          "url": "http://127.0.0.1:4197/assets/home-lower/app-phone-mobile.webp",
+          "ok": true
+        },
+        {
+          "alt": "Download on the App Store",
+          "url": "http://127.0.0.1:4197/assets/home-lower/apple-store.svg",
+          "ok": true
+        },
+        {
+          "alt": "Get it on Google Play",
+          "url": "http://127.0.0.1:4197/assets/home-lower/google-play.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "plans": {
+      "rect": {
+        "x": 16,
+        "y": 9.09375,
+        "width": 358,
+        "height": 826.5625,
+        "top": 9.09375,
+        "right": 374,
+        "bottom": 835.65625,
+        "left": 16
+      },
+      "classes": "trading-plans lower-inset",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "lower-eyebrow",
+          "rect": {
+            "x": 64,
+            "y": 9.09375,
+            "width": 262,
+            "height": 14.390625,
+            "top": 9.09375,
+            "right": 326,
+            "bottom": 23.484375,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "lower-title lower-title--center",
+          "rect": {
+            "x": 64,
+            "y": 43.484375,
+            "width": 262,
+            "height": 66,
+            "top": 43.484375,
+            "right": 326,
+            "bottom": 109.484375,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "trading-plans__frame",
+          "rect": {
+            "x": 64,
+            "y": 173.484375,
+            "width": 262,
+            "height": 662.171875,
+            "top": 173.484375,
+            "right": 326,
+            "bottom": 835.65625,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading plans tailored to you",
+        "Demo",
+        "Standard",
+        "Super Zero"
+      ],
+      "links": [
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/plan-check.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "platforms": {
+      "rect": {
+        "x": 4,
+        "y": -53.34375,
+        "width": 382,
+        "height": 951.578125,
+        "top": -53.34375,
+        "right": 386,
+        "bottom": 898.234375,
+        "left": 4
+      },
+      "classes": "platform-showcase",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "platform-showcase__header",
+          "rect": {
+            "x": 64,
+            "y": 46.65625,
+            "width": 262,
+            "height": 311.578125,
+            "top": 46.65625,
+            "right": 326,
+            "bottom": 358.234375,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "platform-showcase__track lower-carousel__track",
+          "rect": {
+            "x": 64,
+            "y": 382.234375,
+            "width": 262,
+            "height": 360,
+            "top": 382.234375,
+            "right": 326,
+            "bottom": 742.234375,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "lower-carousel__controls",
+          "rect": {
+            "x": 64,
+            "y": 758.234375,
+            "width": 262,
+            "height": 40,
+            "top": 758.234375,
+            "right": 326,
+            "bottom": 798.234375,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trade on your preferred platform",
+        "ZERO Markets App",
+        "TradingView",
+        "MetaTrader 5 ( MT5)",
+        "MetaTrader 4 (MT4)",
+        "BlackArrow"
+      ],
+      "links": [
+        {
+          "text": "Compare platforms",
+          "url": "http://127.0.0.1:4197/platforms/"
+        },
+        {
+          "text": "ZERO Markets AppTrade and manage your positions on iOS and Android.",
+          "url": "http://127.0.0.1:4197/platforms/zero-app/"
+        },
+        {
+          "text": "TradingViewAdvanced charting and direct trading from your ZERO Markets account.",
+          "url": "http://127.0.0.1:4197/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5 ( MT5)Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4 (MT4)The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrowInstitutional-grade tools and automation in one customisable trading platform.",
+          "url": "http://127.0.0.1:4197/platforms/blackarrow/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-zero.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-tradingview.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-mt5.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-mt4.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/platform-blackarrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "chat": {
+      "rect": {
+        "x": 16,
+        "y": -375.765625,
+        "width": 358,
+        "height": 1595.734375,
+        "top": -375.765625,
+        "right": 374,
+        "bottom": 1219.96875,
+        "left": 16
+      },
+      "classes": "home-chat lower-inset",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-chat__frame",
+          "rect": {
+            "x": 64,
+            "y": -285.765625,
+            "width": 262,
+            "height": 1415.734375,
+            "top": -285.765625,
+            "right": 326,
+            "bottom": 1129.96875,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "We speak your language!",
+        "ZERO Markets"
+      ],
+      "links": [
+        {
+          "text": "Live chat now",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        },
+        {
+          "text": "Type your message",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/chat-headset.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/chat-send.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "demo": {
+      "rect": {
+        "x": 16,
+        "y": 231.96875,
+        "width": 358,
+        "height": 380,
+        "top": 231.96875,
+        "right": 374,
+        "bottom": 611.96875,
+        "left": 16
+      },
+      "classes": "demo-callout lower-inset",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "demo-callout__banner",
+          "rect": {
+            "x": 64,
+            "y": 231.96875,
+            "width": 262,
+            "height": 380,
+            "top": 231.96875,
+            "right": 326,
+            "bottom": 611.96875,
+            "left": 64
+          },
+          "background": "url(\"http://127.0.0.1:4197/assets/home-lower/demo-background.png\")"
+        }
+      ],
+      "headings": [
+        "New to trading?"
+      ],
+      "links": [
+        {
+          "text": "Open account",
+          "url": "https://trader.zeromarkets.com/sessions/signup"
+        },
+        {
+          "text": "Free demo",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [],
+      "widgets": []
+    },
+    "reviews": {
+      "rect": {
+        "x": 16,
+        "y": 387.96875,
+        "width": 358,
+        "height": 456.390625,
+        "top": 387.96875,
+        "right": 374,
+        "bottom": 844.359375,
+        "left": 16
+      },
+      "classes": "home-reviews",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "lower-eyebrow",
+          "rect": {
+            "x": 16,
+            "y": 387.96875,
+            "width": 358,
+            "height": 14.390625,
+            "top": 387.96875,
+            "right": 374,
+            "bottom": 402.359375,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "lower-title lower-title--center",
+          "rect": {
+            "x": 16,
+            "y": 418.359375,
+            "width": 358,
+            "height": 66,
+            "top": 418.359375,
+            "right": 374,
+            "bottom": 484.359375,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "home-reviews__track lower-carousel__track",
+          "rect": {
+            "x": 0,
+            "y": 516.359375,
+            "width": 390,
+            "height": 328,
+            "top": 516.359375,
+            "right": 390,
+            "bottom": 844.359375,
+            "left": 0
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trusted by our community"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/review-star.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "footer": {
+      "rect": {
+        "x": 16,
+        "y": -668.375,
+        "width": 358,
+        "height": 2180.859375,
+        "top": -668.375,
+        "right": 374,
+        "bottom": 1512.484375,
+        "left": 16
+      },
+      "classes": "home-footer",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-footer__panel",
+          "rect": {
+            "x": 16,
+            "y": -668.375,
+            "width": 358,
+            "height": 1390.109375,
+            "top": -668.375,
+            "right": 374,
+            "bottom": 721.734375,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "home-footer__legal",
+          "rect": {
+            "x": 16,
+            "y": 721.734375,
+            "width": 358,
+            "height": 790.75,
+            "top": 721.734375,
+            "right": 374,
+            "bottom": 1512.484375,
+            "left": 16
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading",
+        "Platforms & Tools",
+        "Pricing",
+        "Accounts",
+        "Support",
+        "About"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "http://127.0.0.1:4197/"
+        },
+        {
+          "text": "Trading",
+          "url": "http://127.0.0.1:4197/trading/"
+        },
+        {
+          "text": "Forex",
+          "url": "http://127.0.0.1:4197/trading/forex/"
+        },
+        {
+          "text": "Commodities",
+          "url": "http://127.0.0.1:4197/trading/commodities/"
+        },
+        {
+          "text": "Metals",
+          "url": "http://127.0.0.1:4197/trading/metals/"
+        },
+        {
+          "text": "Indices",
+          "url": "http://127.0.0.1:4197/trading/indices/"
+        },
+        {
+          "text": "Shares",
+          "url": "http://127.0.0.1:4197/trading/shares/"
+        },
+        {
+          "text": "Cryptocurrencies",
+          "url": "http://127.0.0.1:4197/trading/crypto/"
+        },
+        {
+          "text": "ETFs",
+          "url": "http://127.0.0.1:4197/trading/etfs/"
+        },
+        {
+          "text": "Platforms & Tools",
+          "url": "http://127.0.0.1:4197/platforms/"
+        },
+        {
+          "text": "ZERO Markets App",
+          "url": "http://127.0.0.1:4197/platforms/zero-app/"
+        },
+        {
+          "text": "TradingView",
+          "url": "http://127.0.0.1:4197/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4",
+          "url": "http://127.0.0.1:4197/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrow",
+          "url": "http://127.0.0.1:4197/platforms/blackarrow/"
+        },
+        {
+          "text": "Autochartist",
+          "url": "http://127.0.0.1:4197/tools/autochartist/"
+        },
+        {
+          "text": "Economic Calendar",
+          "url": "http://127.0.0.1:4197/tools/economic-calendar/"
+        },
+        {
+          "text": "Forex VPS",
+          "url": "http://127.0.0.1:4197/tools/forex-vps/"
+        },
+        {
+          "text": "Pip Calculator",
+          "url": "http://127.0.0.1:4197/tools/pip-calculator/"
+        },
+        {
+          "text": "Copy Trading",
+          "url": "http://127.0.0.1:4197/tools/copy-trading/"
+        },
+        {
+          "text": "Social Trading",
+          "url": "http://127.0.0.1:4197/tools/social-trading/"
+        },
+        {
+          "text": "PAMM",
+          "url": "http://127.0.0.1:4197/tools/pamm/"
+        },
+        {
+          "text": "Pricing",
+          "url": "http://127.0.0.1:4197/pricing/"
+        },
+        {
+          "text": "Spreads",
+          "url": "http://127.0.0.1:4197/pricing/spreads/"
+        },
+        {
+          "text": "Swap Rates",
+          "url": "http://127.0.0.1:4197/pricing/swap-rates/"
+        },
+        {
+          "text": "Trading Hours",
+          "url": "http://127.0.0.1:4197/pricing/trading-hours/"
+        },
+        {
+          "text": "Accounts",
+          "url": "http://127.0.0.1:4197/accounts/"
+        },
+        {
+          "text": "Standard Account",
+          "url": "http://127.0.0.1:4197/accounts/standard-account/"
+        },
+        {
+          "text": "Super Zero Account",
+          "url": "http://127.0.0.1:4197/accounts/super-zero-account/"
+        },
+        {
+          "text": "Islamic Account",
+          "url": "http://127.0.0.1:4197/accounts/islamic-account/"
+        },
+        {
+          "text": "Deposit Funds",
+          "url": "http://127.0.0.1:4197/accounts/deposit-funds/"
+        },
+        {
+          "text": "Withdraw Funds",
+          "url": "http://127.0.0.1:4197/accounts/withdrawal-funds/"
+        },
+        {
+          "text": "Support",
+          "url": "http://127.0.0.1:4197/support/"
+        },
+        {
+          "text": "FAQ",
+          "url": "http://127.0.0.1:4197/support/faq/"
+        },
+        {
+          "text": "Contact Us",
+          "url": "http://127.0.0.1:4197/support/contact-us/"
+        },
+        {
+          "text": "Live Support",
+          "url": "http://127.0.0.1:4197/support/live-support/"
+        },
+        {
+          "text": "Video Tutorials",
+          "url": "http://127.0.0.1:4197/education/video-tutorials/"
+        },
+        {
+          "text": "About",
+          "url": "http://127.0.0.1:4197/about-us/"
+        },
+        {
+          "text": "Why ZERO Markets",
+          "url": "http://127.0.0.1:4197/about-us/why-zero-markets/"
+        },
+        {
+          "text": "Partners",
+          "url": "http://127.0.0.1:4197/about-us/partner/"
+        },
+        {
+          "text": "Regulation & Client Funds",
+          "url": "http://127.0.0.1:4197/about-us/regulation-client-funds/"
+        },
+        {
+          "text": "Legal Documents",
+          "url": "http://127.0.0.1:4197/about-us/legal-documents/"
+        },
+        {
+          "text": "",
+          "url": "https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt"
+        },
+        {
+          "text": "",
+          "url": "https://www.facebook.com/ZeroMarkets"
+        },
+        {
+          "text": "",
+          "url": "https://x.com/ZEROmarkets"
+        },
+        {
+          "text": "",
+          "url": "https://api.whatsapp.com/send?phone=61493062952"
+        },
+        {
+          "text": "",
+          "url": "https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ"
+        },
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        },
+        {
+          "text": "Client Agreement",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf"
+        },
+        {
+          "text": "Privacy policy",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf"
+        }
+      ],
+      "images": [
+        {
+          "alt": "zeromarkets",
+          "url": "http://127.0.0.1:4197/assets/images/zeromarkets.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-instagram.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-facebook.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-x.webp",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-whatsapp.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/social-youtube.svg",
+          "ok": true
+        },
+        {
+          "alt": "Download on the App Store",
+          "url": "http://127.0.0.1:4197/assets/images/apple-store.webp",
+          "ok": true
+        },
+        {
+          "alt": "Get it on Google Play",
+          "url": "http://127.0.0.1:4197/assets/images/google-play.webp",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "resources": {
+      "rect": {
+        "x": 16,
+        "y": 122.859375,
+        "width": 358,
+        "height": 598.765625,
+        "top": 122.859375,
+        "right": 374,
+        "bottom": 721.625,
+        "left": 16
+      },
+      "classes": "home-resources",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "home-resources__grid",
+          "rect": {
+            "x": 28,
+            "y": 134.859375,
+            "width": 334,
+            "height": 574.765625,
+            "top": 134.859375,
+            "right": 362,
+            "bottom": 709.625,
+            "left": 28
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "24/5 Support",
+        "Got any questions?",
+        "Market analysis"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-support.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-help.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-news.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "http://127.0.0.1:4197/assets/home-lower/resource-arrow.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "errors": []
+  }
+}

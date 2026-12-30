@@ -1,0 +1,55 @@
+{
+  "endpoint": "https://trader-api.zeromarkets.org/public/api/offical-website-symbols",
+  "collectedAt": "2026-12-29T19:08:36.679Z",
+  "categories": [
+    {
+      "category": "FOREX",
+      "status": 200,
+      "count": 52,
+      "quoteCount": 0,
+      "file": "symbols-forex.json"
+    },
+    {
+      "category": "COMMODITIES",
+      "status": 200,
+      "count": 4,
+      "quoteCount": 0,
+      "file": "symbols-commodities.json"
+    },
+    {
+      "category": "METALS",
+      "status": 200,
+      "count": 6,
+      "quoteCount": 0,
+      "file": "symbols-metals.json"
+    },
+    {
+      "category": "INDICES",
+      "status": 200,
+      "count": 14,
+      "quoteCount": 0,
+      "file": "symbols-indices.json"
+    },
+    {
+      "category": "Share CFDs",
+      "status": 200,
+      "count": 427,
+      "quoteCount": 0,
+      "file": "symbols-share-cfds.json"
+    },
+    {
+      "category": "CRYPTO",
+      "status": 200,
+      "count": 11,
+      "quoteCount": 0,
+      "file": "symbols-crypto.json"
+    },
+    {
+      "category": "ETFS",
+      "status": 200,
+      "count": 18,
+      "quoteCount": 0,
+      "file": "symbols-etfs.json"
+    }
+  ]
+}

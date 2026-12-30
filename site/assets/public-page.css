@@ -1,0 +1,42 @@
+iframe { visibility: hidden; }
+
+.public-video-frame {
+  background-color: #0b1118;
+}
+
+.public-video-frame::after {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  transform: translate(-50%, -50%);
+  border: 1px solid #00b955;
+  border-radius: 50%;
+  color: #fafafa;
+  content: '▶';
+  pointer-events: none;
+}
+
+.public-widget-link {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  min-width: 0;
+  place-items: center;
+  padding: 24px;
+  color: #00eb6d;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.public-widget-frame { position: relative; }
+.local-market-snapshot { display: block; padding: 8px 24px; color: #8a99a8; font-size: 12px; }
+.local-market-snapshot a { color: #00eb6d; text-decoration: underline; }
+
+@media (max-width: 767px) {
+  html, body { max-width: 100%; overflow-x: clip; }
+  body p { max-width: 100%; }
+}

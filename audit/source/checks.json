@@ -1,0 +1,107 @@
+{
+  "origin": "https://www.zeromarkets.com/",
+  "edge": "159.0.4402.78",
+  "checks": [
+    "desktop carousel selects each slide",
+    "desktop all seven market tabs change the visible panel",
+    "desktop signup guide has three steps and the expected destination",
+    "desktop funding shows the six public payment methods",
+    "mobile menu, exclusive nested panels and Escape",
+    "mobile carousel selects each slide",
+    "mobile all seven market tabs change the visible panel",
+    "mobile signup guide has three steps and the expected destination",
+    "mobile funding shows the six public payment methods"
+  ],
+  "layouts": [
+    {
+      "viewport": 320,
+      "documentWidth": 548,
+      "logoWidth": 88,
+      "heroWidth": 232,
+      "heroHeight": 480,
+      "heroLeft": 44
+    },
+    {
+      "viewport": 390,
+      "documentWidth": 548,
+      "logoWidth": 88,
+      "heroWidth": 302,
+      "heroHeight": 480,
+      "heroLeft": 44
+    },
+    {
+      "viewport": 640,
+      "documentWidth": 640,
+      "logoWidth": 88,
+      "heroWidth": 560,
+      "heroHeight": 480,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 768,
+      "documentWidth": 768,
+      "logoWidth": 88,
+      "heroWidth": 688,
+      "heroHeight": 480,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "logoWidth": 88,
+      "heroWidth": 944,
+      "heroHeight": 480,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 1279,
+      "documentWidth": 1279,
+      "logoWidth": 88,
+      "heroWidth": 1199,
+      "heroHeight": 563,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 1280,
+      "documentWidth": 1280,
+      "logoWidth": 132,
+      "heroWidth": 1200,
+      "heroHeight": 563,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 1440,
+      "documentWidth": 1440,
+      "logoWidth": 132,
+      "heroWidth": 1360,
+      "heroHeight": 638,
+      "heroLeft": 40
+    },
+    {
+      "viewport": 1920,
+      "documentWidth": 1920,
+      "logoWidth": 132,
+      "heroWidth": 1360,
+      "heroHeight": 638,
+      "heroLeft": 280
+    }
+  ],
+  "states": [
+    {
+      "name": "desktop features",
+      "width": 1360,
+      "height": 348.75
+    },
+    {
+      "name": "mobile accordion state after selecting Pricing",
+      "trading": "false",
+      "pricing": "true"
+    },
+    {
+      "name": "mobile features",
+      "width": 302,
+      "height": 839.9375
+    }
+  ],
+  "errors": []
+}

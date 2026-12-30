@@ -1,0 +1,219 @@
+[
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-background.png",
+    "local": "site/assets/home-lower/app-background.png",
+    "bytes": 545838
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/mobile/download-app-gradient-background.png",
+    "local": "site/assets/home-lower/app-background-mobile.png",
+    "bytes": 222911
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-apple-store.svg",
+    "local": "site/assets/home-lower/apple-store.svg",
+    "bytes": 9519
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-google-play.svg",
+    "local": "site/assets/home-lower/google-play.svg",
+    "bytes": 9791
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+    "local": "site/assets/home-lower/plan-asterisk.svg",
+    "bytes": 1862
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+    "local": "site/assets/home-lower/plan-check.svg",
+    "bytes": 1858
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/arrow-back.svg",
+    "local": "site/assets/home-lower/arrow-back.svg",
+    "bytes": 991
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/arrow-forward.svg",
+    "local": "site/assets/home-lower/arrow-forward.svg",
+    "bytes": 954
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/arrow-border-bg.png",
+    "local": "site/assets/home-lower/arrow-border.png",
+    "bytes": 2862
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/platforms/zero-app/icon-arrow-right.svg",
+    "local": "site/assets/home-lower/platform-arrow.svg",
+    "bytes": 778
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-languages.png",
+    "local": "site/assets/home-lower/chat-background.png",
+    "bytes": 81978
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-headset.svg",
+    "local": "site/assets/home-lower/chat-headset.svg",
+    "bytes": 2389
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-send.svg",
+    "local": "site/assets/home-lower/chat-send.svg",
+    "bytes": 1009
+  },
+  {
+    "status": 200,
+    "type": "image/png",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/demo-account-background.png",
+    "local": "site/assets/home-lower/demo-background.png",
+    "bytes": 1578702
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+    "local": "site/assets/home-lower/review-star.svg",
+    "bytes": 1245
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/support_agent.svg",
+    "local": "site/assets/home-lower/resource-support.svg",
+    "bytes": 2842
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/help.svg",
+    "local": "site/assets/home-lower/resource-help.svg",
+    "bytes": 2846
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/notification.svg",
+    "local": "site/assets/home-lower/resource-news.svg",
+    "bytes": 1387
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+    "local": "site/assets/home-lower/resource-arrow.svg",
+    "bytes": 911
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/Whatsapp.svg",
+    "local": "site/assets/home-lower/social-whatsapp.svg",
+    "bytes": 2255
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/Youtube.svg",
+    "local": "site/assets/home-lower/social-youtube.svg",
+    "bytes": 741
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/zero.svg",
+    "local": "site/assets/home-lower/platform-zero.svg",
+    "bytes": 602
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/tradingview.svg",
+    "local": "site/assets/home-lower/platform-tradingview.svg",
+    "bytes": 479
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt5.svg",
+    "local": "site/assets/home-lower/platform-mt5.svg",
+    "bytes": 222109
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt4.svg",
+    "local": "site/assets/home-lower/platform-mt4.svg",
+    "bytes": 218405
+  },
+  {
+    "status": 200,
+    "type": "image/svg+xml",
+    "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/blackarrow.svg",
+    "local": "site/assets/home-lower/platform-blackarrow.svg",
+    "bytes": 1785
+  },
+  {
+    "status": 200,
+    "type": "image/webp",
+    "url": "https://www.zeromarkets.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdownload-app-phone.0io_im1u14vva.png&w=828&q=75",
+    "local": "site/assets/home-lower/app-phone.webp",
+    "bytes": 36054
+  },
+  {
+    "status": 200,
+    "type": "image/webp",
+    "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fmobile%2Fdownload-app-phone-mockup.png&w=384&q=75",
+    "local": "site/assets/home-lower/app-phone-mobile.webp",
+    "bytes": 14610
+  },
+  {
+    "status": 200,
+    "type": "image/webp",
+    "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FInstagram.png&w=32&q=75",
+    "local": "site/assets/home-lower/social-instagram.webp",
+    "bytes": 782
+  },
+  {
+    "status": 200,
+    "type": "image/webp",
+    "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FFacebook.png&w=32&q=75",
+    "local": "site/assets/home-lower/social-facebook.webp",
+    "bytes": 436
+  },
+  {
+    "status": 200,
+    "type": "image/webp",
+    "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FX.png&w=32&q=75",
+    "local": "site/assets/home-lower/social-x.webp",
+    "bytes": 832
+  }
+]

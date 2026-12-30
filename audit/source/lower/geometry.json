@@ -1,0 +1,2894 @@
+{
+  "desktop": {
+    "app": {
+      "rect": {
+        "x": 60,
+        "y": 139.71875,
+        "width": 1320,
+        "height": 620,
+        "top": 139.71875,
+        "right": 1380,
+        "bottom": 759.71875,
+        "left": 60
+      },
+      "classes": "relative ",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "grid h-full grid-cols-[55.76%_28.79%_15.45%] grid-rows-[9.03%_14.68%_64.52%_11.77%]",
+          "rect": {
+            "x": 60,
+            "y": 139.71875,
+            "width": 1320,
+            "height": 620,
+            "top": 139.71875,
+            "right": 1380,
+            "bottom": 759.71875,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Take the markets with you"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Apple Store",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-apple-store.svg",
+          "ok": true
+        },
+        {
+          "alt": "Google Play",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-google-play.svg",
+          "ok": true
+        },
+        {
+          "alt": "Phone",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdownload-app-phone.0io_im1u14vva.png&w=828&q=75",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "plans": {
+      "rect": {
+        "x": 12,
+        "y": 86.71875,
+        "width": 1416,
+        "height": 726.75,
+        "top": 86.71875,
+        "right": 1428,
+        "bottom": 813.46875,
+        "left": 12
+      },
+      "classes": "mx-auto px-12",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "text-[12px] leading-[1.2] md:text-[14px] mb-5 flex items-center justify-center font-semibold tracking-[2.8px] text-(--ZERO-Green-400)",
+          "rect": {
+            "x": 60,
+            "y": 86.71875,
+            "width": 1320,
+            "height": 16.796875,
+            "top": 86.71875,
+            "right": 1380,
+            "bottom": 103.515625,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "text-[30px] leading-[1.1] xl:text-[36px] mb-[64px] text-center font-bold",
+          "rect": {
+            "x": 60,
+            "y": 123.515625,
+            "width": 1320,
+            "height": 39.59375,
+            "top": 123.515625,
+            "right": 1380,
+            "bottom": 163.109375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) py-3",
+          "rect": {
+            "x": 60,
+            "y": 227.109375,
+            "width": 1320,
+            "height": 586.359375,
+            "top": 227.109375,
+            "right": 1380,
+            "bottom": 813.46875,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading plans tailored to you",
+        "Demo",
+        "Standard",
+        "Super Zero"
+      ],
+      "links": [
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "platforms": {
+      "rect": {
+        "x": 0,
+        "y": 51.46875,
+        "width": 1440,
+        "height": 796.390625,
+        "top": 51.46875,
+        "right": 1440,
+        "bottom": 847.859375,
+        "left": 0
+      },
+      "classes": "-mx-3  bg-cover bg-center px-[60px] py-25",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "mb-6 flex flex-wrap items-end justify-between gap-7 py-10",
+          "rect": {
+            "x": 60,
+            "y": 151.46875,
+            "width": 1320,
+            "height": 156.390625,
+            "top": 151.46875,
+            "right": 1380,
+            "bottom": 307.859375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "relative flex scrollbar-none gap-3 overflow-x-auto ",
+          "rect": {
+            "x": 60,
+            "y": 331.859375,
+            "width": 1320,
+            "height": 360,
+            "top": 331.859375,
+            "right": 1380,
+            "bottom": 691.859375,
+            "left": 60
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "mt-4 flex items-center justify-center gap-[10px]",
+          "rect": {
+            "x": 60,
+            "y": 707.859375,
+            "width": 1320,
+            "height": 40,
+            "top": 707.859375,
+            "right": 1380,
+            "bottom": 747.859375,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trade on your preferred platform",
+        "ZERO Markets App",
+        "TradingView",
+        "MetaTrader 5 ( MT5)",
+        "MetaTrader 4 (MT4)",
+        "BlackArrow"
+      ],
+      "links": [
+        {
+          "text": "COMPARE PLATFORMS",
+          "url": "https://www.zeromarkets.com/platforms/"
+        },
+        {
+          "text": "ZERO Markets AppTrade and manage your positions on iOS and Android.",
+          "url": "https://www.zeromarkets.com/platforms/zero-app/"
+        },
+        {
+          "text": "TradingViewAdvanced charting and direct trading from your ZERO Markets account.",
+          "url": "https://www.zeromarkets.com/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5 ( MT5)Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4 (MT4)The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrowInstitutional-grade tools and automation in one customisable trading platform.",
+          "url": "https://www.zeromarkets.com/platforms/blackarrow/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/platforms/zero-app/icon-arrow-right.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/zero.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/tradingview.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt5.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt4.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/blackarrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "chat": {
+      "rect": {
+        "x": 12,
+        "y": 102.859375,
+        "width": 1416,
+        "height": 797,
+        "top": 102.859375,
+        "right": 1428,
+        "bottom": 899.859375,
+        "left": 12
+      },
+      "classes": "px-12 py-[90px]",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "flex rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) gap-3 rounded-[40px] p-3 max-lg:flex-col",
+          "rect": {
+            "x": 60,
+            "y": 192.859375,
+            "width": 1320,
+            "height": 617,
+            "top": 192.859375,
+            "right": 1380,
+            "bottom": 809.859375,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "We speak your language!",
+        "ZERO Markets"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-headset.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-send.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "demo": {
+      "rect": {
+        "x": 12,
+        "y": 204.859375,
+        "width": 1416,
+        "height": 490,
+        "top": 204.859375,
+        "right": 1428,
+        "bottom": 694.859375,
+        "left": 12
+      },
+      "classes": "mx-auto h-full px-12",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "relative ",
+          "rect": {
+            "x": 60,
+            "y": 204.859375,
+            "width": 1320,
+            "height": 490,
+            "top": 204.859375,
+            "right": 1380,
+            "bottom": 694.859375,
+            "left": 60
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "New to trading?"
+      ],
+      "links": [
+        {
+          "text": "Open account",
+          "url": "https://trader.zeromarkets.com/sessions/signup"
+        },
+        {
+          "text": "Free demo",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [],
+      "widgets": []
+    },
+    "reviews": {
+      "rect": {
+        "x": 12,
+        "y": 392.859375,
+        "width": 1416,
+        "height": 506.640625,
+        "top": 392.859375,
+        "right": 1428,
+        "bottom": 899.5,
+        "left": 12
+      },
+      "classes": "",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5",
+          "rect": {
+            "x": 12,
+            "y": 392.859375,
+            "width": 1416,
+            "height": 16.796875,
+            "top": 392.859375,
+            "right": 1428,
+            "bottom": 409.65625,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "text-[30px] leading-[1.1] xl:text-[36px] mb-8 text-center font-bold sm:mb-10",
+          "rect": {
+            "x": 12,
+            "y": 429.65625,
+            "width": 1416,
+            "height": 39.59375,
+            "top": 429.65625,
+            "right": 1428,
+            "bottom": 469.25,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "-mx-4 sm:-mx-3",
+          "rect": {
+            "x": 0,
+            "y": 509.25,
+            "width": 1440,
+            "height": 390.25,
+            "top": 509.25,
+            "right": 1440,
+            "bottom": 899.5,
+            "left": 0
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trusted by our community"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "footer": {
+      "rect": {
+        "x": 12,
+        "y": -202.140625,
+        "width": 1416,
+        "height": 1303.34375,
+        "top": -202.140625,
+        "right": 1428,
+        "bottom": 1101.203125,
+        "left": 12
+      },
+      "classes": "overflow-hidden",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "relative z-10 rounded-[40px] bg-(--Surface-Dark-700) px-4 py-6 sm:p-10",
+          "rect": {
+            "x": 12,
+            "y": -202.140625,
+            "width": 1416,
+            "height": 854.59375,
+            "top": -202.140625,
+            "right": 1428,
+            "bottom": 652.453125,
+            "left": 12
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "pt-5 pb-4 sm:px-6 sm:pt-10 sm:pb-3",
+          "rect": {
+            "x": 12,
+            "y": 451.453125,
+            "width": 1416,
+            "height": 448.75,
+            "top": 451.453125,
+            "right": 1428,
+            "bottom": 900.203125,
+            "left": 12
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading",
+        "Platforms & Tools",
+        "Pricing",
+        "Accounts",
+        "Support",
+        "About"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://www.zeromarkets.com/"
+        },
+        {
+          "text": "Trading",
+          "url": "https://www.zeromarkets.com/trading/"
+        },
+        {
+          "text": "Forex",
+          "url": "https://www.zeromarkets.com/trading/forex/"
+        },
+        {
+          "text": "Commodities",
+          "url": "https://www.zeromarkets.com/trading/commodities/"
+        },
+        {
+          "text": "Metals",
+          "url": "https://www.zeromarkets.com/trading/metals/"
+        },
+        {
+          "text": "Indices",
+          "url": "https://www.zeromarkets.com/trading/indices/"
+        },
+        {
+          "text": "Shares",
+          "url": "https://www.zeromarkets.com/trading/shares/"
+        },
+        {
+          "text": "Cryptocurrencies",
+          "url": "https://www.zeromarkets.com/trading/crypto/"
+        },
+        {
+          "text": "ETFs",
+          "url": "https://www.zeromarkets.com/trading/etfs/"
+        },
+        {
+          "text": "Platforms & Tools",
+          "url": "https://www.zeromarkets.com/platforms/"
+        },
+        {
+          "text": "ZERO App",
+          "url": "https://www.zeromarkets.com/platforms/zero-app/"
+        },
+        {
+          "text": "TradingView",
+          "url": "https://www.zeromarkets.com/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrow",
+          "url": "https://www.zeromarkets.com/platforms/blackarrow/"
+        },
+        {
+          "text": "Autochartist",
+          "url": "https://www.zeromarkets.com/tools/autochartist/"
+        },
+        {
+          "text": "Economic Calendar",
+          "url": "https://www.zeromarkets.com/tools/economic-calendar/"
+        },
+        {
+          "text": "Forex VPS",
+          "url": "https://www.zeromarkets.com/tools/forex-vps/"
+        },
+        {
+          "text": "Pip Calculator",
+          "url": "https://www.zeromarkets.com/tools/pip-calculator/"
+        },
+        {
+          "text": "Copy Trading",
+          "url": "https://www.zeromarkets.com/tools/copy-trading/"
+        },
+        {
+          "text": "Social Trading",
+          "url": "https://www.zeromarkets.com/tools/social-trading/"
+        },
+        {
+          "text": "PAMM",
+          "url": "https://www.zeromarkets.com/tools/pamm/"
+        },
+        {
+          "text": "Pricing",
+          "url": "https://www.zeromarkets.com/pricing/"
+        },
+        {
+          "text": "Spreads",
+          "url": "https://www.zeromarkets.com/pricing/spreads/"
+        },
+        {
+          "text": "Swap Rates",
+          "url": "https://www.zeromarkets.com/pricing/swap-rates/"
+        },
+        {
+          "text": "Trading Hours",
+          "url": "https://www.zeromarkets.com/pricing/trading-hours/"
+        },
+        {
+          "text": "Accounts",
+          "url": "https://www.zeromarkets.com/accounts/"
+        },
+        {
+          "text": "Standard Account",
+          "url": "https://www.zeromarkets.com/accounts/standard-account/"
+        },
+        {
+          "text": "Super Zero Account",
+          "url": "https://www.zeromarkets.com/accounts/super-zero-account/"
+        },
+        {
+          "text": "Islamic Account",
+          "url": "https://www.zeromarkets.com/accounts/islamic-account/"
+        },
+        {
+          "text": "Deposit Funds",
+          "url": "https://www.zeromarkets.com/accounts/deposit-funds/"
+        },
+        {
+          "text": "Withdraw Funds",
+          "url": "https://www.zeromarkets.com/accounts/withdrawal-funds/"
+        },
+        {
+          "text": "Support",
+          "url": "https://www.zeromarkets.com/support/"
+        },
+        {
+          "text": "FAQ",
+          "url": "https://www.zeromarkets.com/support/faq/"
+        },
+        {
+          "text": "Contact Us",
+          "url": "https://www.zeromarkets.com/support/contact-us/"
+        },
+        {
+          "text": "Live Support",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        },
+        {
+          "text": "Video Tutorials",
+          "url": "https://www.zeromarkets.com/education/video-tutorials/"
+        },
+        {
+          "text": "About",
+          "url": "https://www.zeromarkets.com/about-us/"
+        },
+        {
+          "text": "Why ZERO Markets",
+          "url": "https://www.zeromarkets.com/about-us/why-zero-markets/"
+        },
+        {
+          "text": "Partners",
+          "url": "https://www.zeromarkets.com/about-us/partner/"
+        },
+        {
+          "text": "Regulation & Client Funds",
+          "url": "https://www.zeromarkets.com/about-us/regulation-client-funds/"
+        },
+        {
+          "text": "Legal Documents",
+          "url": "https://www.zeromarkets.com/about-us/legal-documents/"
+        },
+        {
+          "text": "",
+          "url": "https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt"
+        },
+        {
+          "text": "",
+          "url": "https://www.facebook.com/ZeroMarkets"
+        },
+        {
+          "text": "",
+          "url": "https://x.com/ZEROmarkets"
+        },
+        {
+          "text": "",
+          "url": "https://api.whatsapp.com/send?phone=61493062952"
+        },
+        {
+          "text": "",
+          "url": "https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ"
+        },
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        },
+        {
+          "text": "Client Agreement",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf"
+        },
+        {
+          "text": "Privacy policy",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf"
+        }
+      ],
+      "images": [
+        {
+          "alt": "zeromarkets",
+          "url": "https://www.zeromarkets.com/assets/images/zeromarkets.svg",
+          "ok": true
+        },
+        {
+          "alt": "instagram",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FInstagram.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "facebook",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FFacebook.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "twitter",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FX.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "whatsapp",
+          "url": "https://www.zeromarkets.com/assets/images/Whatsapp.svg",
+          "ok": true
+        },
+        {
+          "alt": "youtube",
+          "url": "https://www.zeromarkets.com/assets/images/Youtube.svg",
+          "ok": true
+        },
+        {
+          "alt": "Apple Store",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fapple-store.png&w=256&q=75",
+          "ok": true
+        },
+        {
+          "alt": "Google Play",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fgoogle-play.png&w=256&q=75",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "reviewCards": [
+      {
+        "text": "TESTIMONIALS",
+        "tag": "DIV",
+        "css": "text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5"
+      },
+      {
+        "text": "\"Excellent and prompt service from João Bertoncini.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Douglas PiresOct 24, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Amazing broker, fast withdraws, low spreads... Perfect\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Gustavo AraújoAug 14, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"What a surprise, the customer support called me 2 minutes after I signed up for the their Demo account. He was just checking if everything is ok about my verification process (which is silky smooth, btw). And The 100K virtue money in the Demo account is just enough to test out all the theories (like I know which one to choose...lol). Over all, ZERO is such a good surprise, Highly Recommend.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "SJApr 1, 2020",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Perfect, quick and efficient service from Mr. João Bertoncini. Thank you.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Flávio Serafim NogueiraDate of experience: Nov 27, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Support solved the problem as fast as I needed.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Rodrigo FukuokaDate of experience: Nov 25, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"The support is amazing... Always promptly attended to via WhatsApp. I highly recommend it.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Giuliano KaroleskiNov 21, 2024",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Excellent and prompt service from João Bertoncini.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Douglas PiresOct 24, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Amazing broker, fast withdraws, low spreads... Perfect\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Gustavo AraújoAug 14, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"What a surprise, the customer support called me 2 minutes after I signed up for the their Demo account. He was just checking if everything is ok about my verification process (which is silky smooth, btw). And The 100K virtue money in the Demo account is just enough to test out all the theories (like I know which one to choose...lol). Over all, ZERO is such a good surprise, Highly Recommend.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "SJApr 1, 2020",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Perfect, quick and efficient service from Mr. João Bertoncini. Thank you.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Flávio Serafim NogueiraDate of experience: Nov 27, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Support solved the problem as fast as I needed.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Rodrigo FukuokaDate of experience: Nov 25, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"The support is amazing... Always promptly attended to via WhatsApp. I highly recommend it.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Giuliano KaroleskiNov 21, 2024",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      }
+    ],
+    "resources": {
+      "rect": {
+        "x": 12,
+        "y": 327.5,
+        "width": 1416,
+        "height": 244.359375,
+        "top": 327.5,
+        "right": 1428,
+        "bottom": 571.859375,
+        "left": 12
+      },
+      "classes": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "flex flex-col gap-3 rounded-[20px] bg-(--Surface-Dark-700) p-3 md:flex-row",
+          "rect": {
+            "x": 24,
+            "y": 339.5,
+            "width": 1392,
+            "height": 220.359375,
+            "top": 339.5,
+            "right": 1416,
+            "bottom": 559.859375,
+            "left": 24
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [],
+      "links": [],
+      "images": [
+        {
+          "alt": "Bolt",
+          "url": "https://www.zeromarkets.com/assets/images/support_agent.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        },
+        {
+          "alt": "Help",
+          "url": "https://www.zeromarkets.com/assets/images/help.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        },
+        {
+          "alt": "Notification",
+          "url": "https://www.zeromarkets.com/assets/images/notification.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "inventory": [
+      {
+        "css": "mx-auto flex flex-col justify-between gap-4 px-7 xl:flex-row",
+        "text": "Fund your account your way\n\nChoose from a range of secure payment methods and start trading in minutes.",
+        "y": 3017.71875,
+        "height": 406,
+        "background": "none"
+      },
+      {
+        "css": "h-20",
+        "text": "",
+        "y": 3423.71875,
+        "height": 80,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto  md:hidden",
+        "text": "Take the markets with youDownload the ZERO Markets app to stay connected to global markets with real-time upda",
+        "y": 7816,
+        "height": 0,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto hidden px-12 md:block",
+        "text": "Take the markets with you\n\nDownload the ZERO Markets app to stay connected to global markets with real-time up",
+        "y": 3503.71875,
+        "height": 620,
+        "background": "none"
+      },
+      {
+        "css": "h-[148px]",
+        "text": "",
+        "y": 4123.71875,
+        "height": 148,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto px-12",
+        "text": "OUR PLAN\n\nTrading plans tailored to you\nDemo\n\nPractise trading in a risk-free environment using virtual funds ",
+        "y": 4271.71875,
+        "height": 726.75,
+        "background": "none"
+      },
+      {
+        "css": "h-[200px]",
+        "text": "",
+        "y": 4998.46875,
+        "height": 200,
+        "background": "none"
+      },
+      {
+        "css": "-mx-3  bg-cover bg-center px-[60px] py-25",
+        "text": "WORLD CLASS PLATFORM\n\nTrade on your preferred platform\nCOMPARE PLATFORMS\nZERO Markets App\n\nTrade and manage yo",
+        "y": 5198.46875,
+        "height": 796.390625,
+        "background": "none"
+      },
+      {
+        "css": "px-12 py-[90px]",
+        "text": "LIVE CHAT\n\nWe speak your language!\n\nGot a question? Join our Live Chat.\n\nLive chat now\nZERO Markets\n\n• Online\n",
+        "y": 5994.859375,
+        "height": 797,
+        "background": "none"
+      },
+      {
+        "css": "h-15",
+        "text": "",
+        "y": 6791.859375,
+        "height": 60,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto h-full px-12",
+        "text": "New to trading?\n\nUse a demo account to practise trading with virtual funds and build confidence before moving ",
+        "y": 6851.859375,
+        "height": 490,
+        "background": "none"
+      },
+      {
+        "css": "h-30",
+        "text": "",
+        "y": 7341.859375,
+        "height": 120,
+        "background": "none"
+      },
+      {
+        "css": "",
+        "text": "TESTIMONIALS\n\nTrusted by our community\n\n\"Excellent and prompt service from João Bertoncini.\"\n\nDO\n\nDouglas Pire",
+        "y": 7461.859375,
+        "height": 506.640625,
+        "background": "none"
+      },
+      {
+        "css": "h-[100px]",
+        "text": "",
+        "y": 7968.5,
+        "height": 100,
+        "background": "none"
+      },
+      {
+        "css": "bg-background px-4 pb-6 text-(--ZERO-Gray-400) sm:px-10 sm:pb-8",
+        "text": "1 & 2 commission applies",
+        "y": 8068.5,
+        "height": 75,
+        "background": "none"
+      },
+      {
+        "css": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3",
+        "text": "24/5 SUPPORT\n\nOur multilingual support team is available 24/5 to assist with your enquiries.\n\nGOT ANY QUESTION",
+        "y": 8143.5,
+        "height": 244.359375,
+        "background": "none"
+      },
+      {
+        "css": "h-[30px]",
+        "text": "",
+        "y": 8387.859375,
+        "height": 30,
+        "background": "none"
+      },
+      {
+        "css": "overflow-hidden",
+        "text": "Trading\nForex\nCommodities\nMetals\nIndices\nShares\nCryptocurrencies\nETFs\nPlatforms & Tools\nZERO App\nTradingView\nM",
+        "y": 8417.859375,
+        "height": 1303.34375,
+        "background": "none"
+      }
+    ],
+    "errors": []
+  },
+  "mobile": {
+    "app": {
+      "rect": {
+        "x": 16,
+        "y": 79.859375,
+        "width": 358,
+        "height": 683.890625,
+        "top": 79.859375,
+        "right": 374,
+        "bottom": 763.75,
+        "left": 16
+      },
+      "classes": "mx-auto max-w-[480px] pt-[125px] pb-[30px]",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "flex min-h-[528px] flex-col rounded-[24px] bg-(--Main-ZERO-Surface-Dark---800) bg-cover bg-center pb-6",
+          "rect": {
+            "x": 16,
+            "y": 204.859375,
+            "width": 358,
+            "height": 528.890625,
+            "top": 204.859375,
+            "right": 374,
+            "bottom": 733.75,
+            "left": 16
+          },
+          "background": "url(\"https://www.zeromarkets.com/assets/images/homepage/mobile/download-app-gradient-background.png\")"
+        }
+      ],
+      "headings": [
+        "Take the markets with you"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        }
+      ],
+      "images": [
+        {
+          "alt": "ZERO Markets app trading chart on iPhone",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fmobile%2Fdownload-app-phone-mockup.png&w=384&q=75",
+          "ok": true
+        },
+        {
+          "alt": "Download on the App Store",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-apple-store.svg",
+          "ok": true
+        },
+        {
+          "alt": "Get it on Google Play",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/download-app-google-play.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "plans": {
+      "rect": {
+        "x": 16,
+        "y": 25.75,
+        "width": 358,
+        "height": 792.96875,
+        "top": 25.75,
+        "right": 374,
+        "bottom": 818.71875,
+        "left": 16
+      },
+      "classes": "mx-auto px-12",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "text-[12px] leading-[1.2] md:text-[14px] mb-5 flex items-center justify-center font-semibold tracking-[2.8px] text-(--ZERO-Green-400)",
+          "rect": {
+            "x": 64,
+            "y": 25.75,
+            "width": 262,
+            "height": 14.390625,
+            "top": 25.75,
+            "right": 326,
+            "bottom": 40.140625,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "text-[30px] leading-[1.1] xl:text-[36px] mb-[64px] text-center font-bold",
+          "rect": {
+            "x": 64,
+            "y": 60.140625,
+            "width": 262,
+            "height": 66,
+            "top": 60.140625,
+            "right": 326,
+            "bottom": 126.140625,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) py-3",
+          "rect": {
+            "x": 64,
+            "y": 190.140625,
+            "width": 262,
+            "height": 628.578125,
+            "top": 190.140625,
+            "right": 326,
+            "bottom": 818.71875,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading plans tailored to you",
+        "Demo",
+        "Standard",
+        "Super Zero"
+      ],
+      "links": [
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        },
+        {
+          "text": "Get started",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Asterisk",
+          "url": "https://www.zeromarkets.com/assets/images/asterisk.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Outline Check Circle",
+          "url": "https://www.zeromarkets.com/assets/images/outline-check-circle.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Back",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Forward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "platforms": {
+      "rect": {
+        "x": 4,
+        "y": -54.28125,
+        "width": 382,
+        "height": 951.578125,
+        "top": -54.28125,
+        "right": 386,
+        "bottom": 897.296875,
+        "left": 4
+      },
+      "classes": "-mx-3  bg-cover bg-center px-[60px] py-25",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "mb-6 flex flex-wrap items-end justify-between gap-7 py-10",
+          "rect": {
+            "x": 64,
+            "y": 45.71875,
+            "width": 262,
+            "height": 311.578125,
+            "top": 45.71875,
+            "right": 326,
+            "bottom": 357.296875,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "relative flex scrollbar-none gap-3 overflow-x-auto ",
+          "rect": {
+            "x": 64,
+            "y": 381.296875,
+            "width": 262,
+            "height": 360,
+            "top": 381.296875,
+            "right": 326,
+            "bottom": 741.296875,
+            "left": 64
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "mt-4 flex items-center justify-center gap-[10px]",
+          "rect": {
+            "x": 64,
+            "y": 757.296875,
+            "width": 262,
+            "height": 40,
+            "top": 757.296875,
+            "right": 326,
+            "bottom": 797.296875,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trade on your preferred platform",
+        "ZERO Markets App",
+        "TradingView",
+        "MetaTrader 5 ( MT5)",
+        "MetaTrader 4 (MT4)",
+        "BlackArrow"
+      ],
+      "links": [
+        {
+          "text": "COMPARE PLATFORMS",
+          "url": "https://www.zeromarkets.com/platforms/"
+        },
+        {
+          "text": "ZERO Markets AppTrade and manage your positions on iOS and Android.",
+          "url": "https://www.zeromarkets.com/platforms/zero-app/"
+        },
+        {
+          "text": "TradingViewAdvanced charting and direct trading from your ZERO Markets account.",
+          "url": "https://www.zeromarkets.com/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5 ( MT5)Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4 (MT4)The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrowInstitutional-grade tools and automation in one customisable trading platform.",
+          "url": "https://www.zeromarkets.com/platforms/blackarrow/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/platforms/zero-app/icon-arrow-right.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/zero.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/tradingview.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt5.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/mt4.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/platforms/blackarrow.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-back.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-forward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "chat": {
+      "rect": {
+        "x": 16,
+        "y": -375.703125,
+        "width": 358,
+        "height": 1595.734375,
+        "top": -375.703125,
+        "right": 374,
+        "bottom": 1220.03125,
+        "left": 16
+      },
+      "classes": "px-12 py-[90px]",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "flex rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) gap-3 rounded-[40px] p-3 max-lg:flex-col",
+          "rect": {
+            "x": 64,
+            "y": -285.703125,
+            "width": 262,
+            "height": 1415.734375,
+            "top": -285.703125,
+            "right": 326,
+            "bottom": 1130.03125,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "We speak your language!",
+        "ZERO Markets"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-headset.svg",
+          "ok": true
+        },
+        {
+          "alt": "",
+          "url": "https://www.zeromarkets.com/assets/images/homepage/live-chat-send.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "demo": {
+      "rect": {
+        "x": 16,
+        "y": 232.03125,
+        "width": 358,
+        "height": 380,
+        "top": 232.03125,
+        "right": 374,
+        "bottom": 612.03125,
+        "left": 16
+      },
+      "classes": "mx-auto h-full px-12",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "relative ",
+          "rect": {
+            "x": 64,
+            "y": 232.03125,
+            "width": 262,
+            "height": 380,
+            "top": 232.03125,
+            "right": 326,
+            "bottom": 612.03125,
+            "left": 64
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "New to trading?"
+      ],
+      "links": [
+        {
+          "text": "Open account",
+          "url": "https://trader.zeromarkets.com/sessions/signup"
+        },
+        {
+          "text": "Free demo",
+          "url": "https://trader.zeromarkets.com/sessions/signin"
+        }
+      ],
+      "images": [],
+      "widgets": []
+    },
+    "reviews": {
+      "rect": {
+        "x": 16,
+        "y": 388.03125,
+        "width": 358,
+        "height": 456.359375,
+        "top": 388.03125,
+        "right": 374,
+        "bottom": 844.390625,
+        "left": 16
+      },
+      "classes": "",
+      "children": [
+        {
+          "tag": "P",
+          "classes": "text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5",
+          "rect": {
+            "x": 16,
+            "y": 388.03125,
+            "width": 358,
+            "height": 14.390625,
+            "top": 388.03125,
+            "right": 374,
+            "bottom": 402.421875,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "H2",
+          "classes": "text-[30px] leading-[1.1] xl:text-[36px] mb-8 text-center font-bold sm:mb-10",
+          "rect": {
+            "x": 16,
+            "y": 418.421875,
+            "width": 358,
+            "height": 66,
+            "top": 418.421875,
+            "right": 374,
+            "bottom": 484.421875,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "-mx-4 sm:-mx-3",
+          "rect": {
+            "x": 0,
+            "y": 516.421875,
+            "width": 390,
+            "height": 327.96875,
+            "top": 516.421875,
+            "right": 390,
+            "bottom": 844.390625,
+            "left": 0
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trusted by our community"
+      ],
+      "links": [],
+      "images": [
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        },
+        {
+          "alt": "Star",
+          "url": "https://www.zeromarkets.com/assets/images/star-filled.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "footer": {
+      "rect": {
+        "x": 16,
+        "y": -668.34375,
+        "width": 358,
+        "height": 2180.859375,
+        "top": -668.34375,
+        "right": 374,
+        "bottom": 1512.515625,
+        "left": 16
+      },
+      "classes": "overflow-hidden",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "relative z-10 rounded-[40px] bg-(--Surface-Dark-700) px-4 py-6 sm:p-10",
+          "rect": {
+            "x": 16,
+            "y": -668.34375,
+            "width": 358,
+            "height": 1390.109375,
+            "top": -668.34375,
+            "right": 374,
+            "bottom": 721.765625,
+            "left": 16
+          },
+          "background": "none"
+        },
+        {
+          "tag": "DIV",
+          "classes": "pt-5 pb-4 sm:px-6 sm:pt-10 sm:pb-3",
+          "rect": {
+            "x": 16,
+            "y": 52.765625,
+            "width": 358,
+            "height": 790.75,
+            "top": 52.765625,
+            "right": 374,
+            "bottom": 843.515625,
+            "left": 16
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [
+        "Trading",
+        "Platforms & Tools",
+        "Pricing",
+        "Accounts",
+        "Support",
+        "About"
+      ],
+      "links": [
+        {
+          "text": "",
+          "url": "https://www.zeromarkets.com/"
+        },
+        {
+          "text": "Trading",
+          "url": "https://www.zeromarkets.com/trading/"
+        },
+        {
+          "text": "Forex",
+          "url": "https://www.zeromarkets.com/trading/forex/"
+        },
+        {
+          "text": "Commodities",
+          "url": "https://www.zeromarkets.com/trading/commodities/"
+        },
+        {
+          "text": "Metals",
+          "url": "https://www.zeromarkets.com/trading/metals/"
+        },
+        {
+          "text": "Indices",
+          "url": "https://www.zeromarkets.com/trading/indices/"
+        },
+        {
+          "text": "Shares",
+          "url": "https://www.zeromarkets.com/trading/shares/"
+        },
+        {
+          "text": "Cryptocurrencies",
+          "url": "https://www.zeromarkets.com/trading/crypto/"
+        },
+        {
+          "text": "ETFs",
+          "url": "https://www.zeromarkets.com/trading/etfs/"
+        },
+        {
+          "text": "Platforms & Tools",
+          "url": "https://www.zeromarkets.com/platforms/"
+        },
+        {
+          "text": "ZERO App",
+          "url": "https://www.zeromarkets.com/platforms/zero-app/"
+        },
+        {
+          "text": "TradingView",
+          "url": "https://www.zeromarkets.com/platforms/trading-view/"
+        },
+        {
+          "text": "MetaTrader 5",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-5/"
+        },
+        {
+          "text": "MetaTrader 4",
+          "url": "https://www.zeromarkets.com/platforms/metatrader-4/"
+        },
+        {
+          "text": "BlackArrow",
+          "url": "https://www.zeromarkets.com/platforms/blackarrow/"
+        },
+        {
+          "text": "Autochartist",
+          "url": "https://www.zeromarkets.com/tools/autochartist/"
+        },
+        {
+          "text": "Economic Calendar",
+          "url": "https://www.zeromarkets.com/tools/economic-calendar/"
+        },
+        {
+          "text": "Forex VPS",
+          "url": "https://www.zeromarkets.com/tools/forex-vps/"
+        },
+        {
+          "text": "Pip Calculator",
+          "url": "https://www.zeromarkets.com/tools/pip-calculator/"
+        },
+        {
+          "text": "Copy Trading",
+          "url": "https://www.zeromarkets.com/tools/copy-trading/"
+        },
+        {
+          "text": "Social Trading",
+          "url": "https://www.zeromarkets.com/tools/social-trading/"
+        },
+        {
+          "text": "PAMM",
+          "url": "https://www.zeromarkets.com/tools/pamm/"
+        },
+        {
+          "text": "Pricing",
+          "url": "https://www.zeromarkets.com/pricing/"
+        },
+        {
+          "text": "Spreads",
+          "url": "https://www.zeromarkets.com/pricing/spreads/"
+        },
+        {
+          "text": "Swap Rates",
+          "url": "https://www.zeromarkets.com/pricing/swap-rates/"
+        },
+        {
+          "text": "Trading Hours",
+          "url": "https://www.zeromarkets.com/pricing/trading-hours/"
+        },
+        {
+          "text": "Accounts",
+          "url": "https://www.zeromarkets.com/accounts/"
+        },
+        {
+          "text": "Standard Account",
+          "url": "https://www.zeromarkets.com/accounts/standard-account/"
+        },
+        {
+          "text": "Super Zero Account",
+          "url": "https://www.zeromarkets.com/accounts/super-zero-account/"
+        },
+        {
+          "text": "Islamic Account",
+          "url": "https://www.zeromarkets.com/accounts/islamic-account/"
+        },
+        {
+          "text": "Deposit Funds",
+          "url": "https://www.zeromarkets.com/accounts/deposit-funds/"
+        },
+        {
+          "text": "Withdraw Funds",
+          "url": "https://www.zeromarkets.com/accounts/withdrawal-funds/"
+        },
+        {
+          "text": "Support",
+          "url": "https://www.zeromarkets.com/support/"
+        },
+        {
+          "text": "FAQ",
+          "url": "https://www.zeromarkets.com/support/faq/"
+        },
+        {
+          "text": "Contact Us",
+          "url": "https://www.zeromarkets.com/support/contact-us/"
+        },
+        {
+          "text": "Live Support",
+          "url": "https://www.zeromarkets.com/support/live-support/"
+        },
+        {
+          "text": "Video Tutorials",
+          "url": "https://www.zeromarkets.com/education/video-tutorials/"
+        },
+        {
+          "text": "About",
+          "url": "https://www.zeromarkets.com/about-us/"
+        },
+        {
+          "text": "Why ZERO Markets",
+          "url": "https://www.zeromarkets.com/about-us/why-zero-markets/"
+        },
+        {
+          "text": "Partners",
+          "url": "https://www.zeromarkets.com/about-us/partner/"
+        },
+        {
+          "text": "Regulation & Client Funds",
+          "url": "https://www.zeromarkets.com/about-us/regulation-client-funds/"
+        },
+        {
+          "text": "Legal Documents",
+          "url": "https://www.zeromarkets.com/about-us/legal-documents/"
+        },
+        {
+          "text": "",
+          "url": "https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt"
+        },
+        {
+          "text": "",
+          "url": "https://www.facebook.com/ZeroMarkets"
+        },
+        {
+          "text": "",
+          "url": "https://x.com/ZEROmarkets"
+        },
+        {
+          "text": "",
+          "url": "https://api.whatsapp.com/send?phone=61493062952"
+        },
+        {
+          "text": "",
+          "url": "https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ"
+        },
+        {
+          "text": "",
+          "url": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435"
+        },
+        {
+          "text": "",
+          "url": "https://play.google.com/store/apps/details?id=com.zeromarkets"
+        },
+        {
+          "text": "Client Agreement",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf"
+        },
+        {
+          "text": "Privacy policy",
+          "url": "https://www.zeromarkets.com/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf"
+        }
+      ],
+      "images": [
+        {
+          "alt": "zeromarkets",
+          "url": "https://www.zeromarkets.com/assets/images/zeromarkets.svg",
+          "ok": true
+        },
+        {
+          "alt": "instagram",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FInstagram.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "facebook",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FFacebook.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "twitter",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2FX.png&w=32&q=75",
+          "ok": true
+        },
+        {
+          "alt": "whatsapp",
+          "url": "https://www.zeromarkets.com/assets/images/Whatsapp.svg",
+          "ok": true
+        },
+        {
+          "alt": "youtube",
+          "url": "https://www.zeromarkets.com/assets/images/Youtube.svg",
+          "ok": true
+        },
+        {
+          "alt": "Apple Store",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fapple-store.png&w=256&q=75",
+          "ok": true
+        },
+        {
+          "alt": "Google Play",
+          "url": "https://www.zeromarkets.com/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fgoogle-play.png&w=256&q=75",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "reviewCards": [
+      {
+        "text": "TESTIMONIALS",
+        "tag": "DIV",
+        "css": "text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5"
+      },
+      {
+        "text": "\"Excellent and prompt service from João Bertoncini.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Douglas PiresOct 24, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Amazing broker, fast withdraws, low spreads... Perfect\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Gustavo AraújoAug 14, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"What a surprise, the customer support called me 2 minutes after I signed up for the their Demo account. He was just checking if everything is ok about my verification process (which is silky smooth, btw). And The 100K virtue money in the Demo account is just enough to test out all the theories (like I know which one to choose...lol). Over all, ZERO is such a good surprise, Highly Recommend.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "SJApr 1, 2020",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Perfect, quick and efficient service from Mr. João Bertoncini. Thank you.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Flávio Serafim NogueiraDate of experience: Nov 27, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Support solved the problem as fast as I needed.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Rodrigo FukuokaDate of experience: Nov 25, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"The support is amazing... Always promptly attended to via WhatsApp. I highly recommend it.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Giuliano KaroleskiNov 21, 2024",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Excellent and prompt service from João Bertoncini.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Douglas PiresOct 24, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Amazing broker, fast withdraws, low spreads... Perfect\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Gustavo AraújoAug 14, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"What a surprise, the customer support called me 2 minutes after I signed up for the their Demo account. He was just checking if everything is ok about my verification process (which is silky smooth, btw). And The 100K virtue money in the Demo account is just enough to test out all the theories (like I know which one to choose...lol). Over all, ZERO is such a good surprise, Highly Recommend.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "SJApr 1, 2020",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Perfect, quick and efficient service from Mr. João Bertoncini. Thank you.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Flávio Serafim NogueiraDate of experience: Nov 27, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"Support solved the problem as fast as I needed.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Rodrigo FukuokaDate of experience: Nov 25, 2026",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "\"The support is amazing... Always promptly attended to via WhatsApp. I highly recommend it.\"",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      },
+      {
+        "text": "Giuliano KaroleskiNov 21, 2024",
+        "tag": "DIV",
+        "css": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)"
+      }
+    ],
+    "resources": {
+      "rect": {
+        "x": 16,
+        "y": 122.890625,
+        "width": 358,
+        "height": 598.765625,
+        "top": 122.890625,
+        "right": 374,
+        "bottom": 721.65625,
+        "left": 16
+      },
+      "classes": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3",
+      "children": [
+        {
+          "tag": "DIV",
+          "classes": "flex flex-col gap-3 rounded-[20px] bg-(--Surface-Dark-700) p-3 md:flex-row",
+          "rect": {
+            "x": 28,
+            "y": 134.890625,
+            "width": 334,
+            "height": 574.765625,
+            "top": 134.890625,
+            "right": 362,
+            "bottom": 709.65625,
+            "left": 28
+          },
+          "background": "none"
+        }
+      ],
+      "headings": [],
+      "links": [],
+      "images": [
+        {
+          "alt": "Bolt",
+          "url": "https://www.zeromarkets.com/assets/images/support_agent.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        },
+        {
+          "alt": "Help",
+          "url": "https://www.zeromarkets.com/assets/images/help.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        },
+        {
+          "alt": "Notification",
+          "url": "https://www.zeromarkets.com/assets/images/notification.svg",
+          "ok": true
+        },
+        {
+          "alt": "Arrow Outward",
+          "url": "https://www.zeromarkets.com/assets/images/arrow-outward.svg",
+          "ok": true
+        }
+      ],
+      "widgets": []
+    },
+    "inventory": [
+      {
+        "css": "mx-auto flex flex-col justify-between gap-4 px-7 xl:flex-row",
+        "text": "Fund your account your way\n\nChoose from a range of secure payment methods and start trading in minutes.",
+        "y": 4665.875,
+        "height": 348.984375,
+        "background": "none"
+      },
+      {
+        "css": "h-20",
+        "text": "",
+        "y": 5014.859375,
+        "height": 80,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto  md:hidden",
+        "text": "Take the markets with you\n\nDownload the ZERO Markets app to stay connected to global markets with real-time up",
+        "y": 5094.859375,
+        "height": 683.890625,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto hidden px-12 md:block",
+        "text": "Take the markets with youDownload the ZERO Markets app to stay connected to global markets with real-time upda",
+        "y": 10526,
+        "height": 0,
+        "background": "none"
+      },
+      {
+        "css": "h-[148px]",
+        "text": "",
+        "y": 5778.75,
+        "height": 148,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto px-12",
+        "text": "OUR PLAN\n\nTrading plans tailored to you\nDemo\n\nPractise trading in a risk-free environment using virtual funds ",
+        "y": 5926.75,
+        "height": 792.96875,
+        "background": "none"
+      },
+      {
+        "css": "h-[200px]",
+        "text": "",
+        "y": 6719.71875,
+        "height": 200,
+        "background": "none"
+      },
+      {
+        "css": "-mx-3  bg-cover bg-center px-[60px] py-25",
+        "text": "WORLD CLASS PLATFORM\n\nTrade on your preferred platform\nCOMPARE PLATFORMS\nZERO Markets App\n\nTrade and manage yo",
+        "y": 6919.71875,
+        "height": 951.578125,
+        "background": "none"
+      },
+      {
+        "css": "px-12 py-[90px]",
+        "text": "LIVE CHAT\n\nWe speak your language!\n\nGot a question? Join our Live Chat.\n\nLive chat now\nZERO Markets\n\n• Online\n",
+        "y": 7871.296875,
+        "height": 1595.734375,
+        "background": "none"
+      },
+      {
+        "css": "h-15",
+        "text": "",
+        "y": 9467.03125,
+        "height": 60,
+        "background": "none"
+      },
+      {
+        "css": "mx-auto h-full px-12",
+        "text": "New to trading?\n\nUse a demo account to practise trading with virtual funds and build confidence before moving ",
+        "y": 9527.03125,
+        "height": 380,
+        "background": "none"
+      },
+      {
+        "css": "h-30",
+        "text": "",
+        "y": 9907.03125,
+        "height": 120,
+        "background": "none"
+      },
+      {
+        "css": "",
+        "text": "TESTIMONIALS\n\nTrusted by our community\n\n\"Excellent and prompt service from João Bertoncini.\"\n\nDO\n\nDouglas Pire",
+        "y": 10027.03125,
+        "height": 456.359375,
+        "background": "none"
+      },
+      {
+        "css": "h-[100px]",
+        "text": "",
+        "y": 10483.390625,
+        "height": 100,
+        "background": "none"
+      },
+      {
+        "css": "bg-background px-4 pb-6 text-(--ZERO-Gray-400) sm:px-10 sm:pb-8",
+        "text": "1 & 2 commission applies",
+        "y": 10583.390625,
+        "height": 65.5,
+        "background": "none"
+      },
+      {
+        "css": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3",
+        "text": "24/5 SUPPORT\n\nOur multilingual support team is available 24/5 to assist with your enquiries.\n\nGOT ANY QUESTION",
+        "y": 10648.890625,
+        "height": 598.765625,
+        "background": "none"
+      },
+      {
+        "css": "h-[30px]",
+        "text": "",
+        "y": 11247.65625,
+        "height": 30,
+        "background": "none"
+      },
+      {
+        "css": "overflow-hidden",
+        "text": "Trading\nForex\nCommodities\nMetals\nIndices\nShares\nCryptocurrencies\nETFs\nPlatforms & Tools\nZERO App\nTradingView\nM",
+        "y": 11277.65625,
+        "height": 2180.859375,
+        "background": "none"
+      }
+    ],
+    "errors": []
+  }
+}

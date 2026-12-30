@@ -1,0 +1,242 @@
+[
+  {
+    "viewport": "desktop",
+    "section": "app",
+    "source": [
+      1320,
+      620
+    ],
+    "local": [
+      1320,
+      620
+    ],
+    "compared": 818400,
+    "rawDifference": 0,
+    "perceptualDifference": 0
+  },
+  {
+    "viewport": "desktop",
+    "section": "plans",
+    "source": [
+      1416,
+      726
+    ],
+    "local": [
+      1416,
+      726
+    ],
+    "compared": 1028016,
+    "rawDifference": 23179,
+    "perceptualDifference": 2856
+  },
+  {
+    "viewport": "desktop",
+    "section": "platforms",
+    "source": [
+      1440,
+      796
+    ],
+    "local": [
+      1440,
+      796
+    ],
+    "compared": 1146240,
+    "rawDifference": 10984,
+    "perceptualDifference": 1318
+  },
+  {
+    "viewport": "desktop",
+    "section": "chat",
+    "source": [
+      1416,
+      797
+    ],
+    "local": [
+      1416,
+      797
+    ],
+    "compared": 1128552,
+    "rawDifference": 1538,
+    "perceptualDifference": 641
+  },
+  {
+    "viewport": "desktop",
+    "section": "demo",
+    "source": [
+      1416,
+      490
+    ],
+    "local": [
+      1416,
+      490
+    ],
+    "compared": 693840,
+    "rawDifference": 0,
+    "perceptualDifference": 0
+  },
+  {
+    "viewport": "desktop",
+    "section": "reviews",
+    "source": [
+      1416,
+      506
+    ],
+    "local": [
+      1416,
+      508
+    ],
+    "compared": 716496,
+    "rawDifference": 58477,
+    "perceptualDifference": 17743
+  },
+  {
+    "viewport": "desktop",
+    "section": "resources",
+    "source": [
+      1416,
+      244
+    ],
+    "local": [
+      1416,
+      244
+    ],
+    "compared": 345504,
+    "rawDifference": 13002,
+    "perceptualDifference": 3984
+  },
+  {
+    "viewport": "desktop",
+    "section": "footer",
+    "source": [
+      1416,
+      1305
+    ],
+    "local": [
+      1416,
+      1304
+    ],
+    "compared": 1846464,
+    "rawDifference": 170611,
+    "perceptualDifference": 70102
+  },
+  {
+    "viewport": "mobile",
+    "section": "app",
+    "source": [
+      358,
+      683
+    ],
+    "local": [
+      358,
+      683
+    ],
+    "compared": 244514,
+    "rawDifference": 9389,
+    "perceptualDifference": 4403
+  },
+  {
+    "viewport": "mobile",
+    "section": "plans",
+    "source": [
+      358,
+      792
+    ],
+    "local": [
+      358,
+      826
+    ],
+    "compared": 283536,
+    "rawDifference": 62578,
+    "perceptualDifference": 31402
+  },
+  {
+    "viewport": "mobile",
+    "section": "platforms",
+    "source": [
+      382,
+      953
+    ],
+    "local": [
+      382,
+      953
+    ],
+    "compared": 364046,
+    "rawDifference": 21601,
+    "perceptualDifference": 4113
+  },
+  {
+    "viewport": "mobile",
+    "section": "chat",
+    "source": [
+      358,
+      1597
+    ],
+    "local": [
+      358,
+      1596
+    ],
+    "compared": 571368,
+    "rawDifference": 583,
+    "perceptualDifference": 260
+  },
+  {
+    "viewport": "mobile",
+    "section": "demo",
+    "source": [
+      358,
+      380
+    ],
+    "local": [
+      358,
+      380
+    ],
+    "compared": 136040,
+    "rawDifference": 20473,
+    "perceptualDifference": 12795
+  },
+  {
+    "viewport": "mobile",
+    "section": "reviews",
+    "source": [
+      358,
+      457
+    ],
+    "local": [
+      358,
+      458
+    ],
+    "compared": 163606,
+    "rawDifference": 11534,
+    "perceptualDifference": 2488
+  },
+  {
+    "viewport": "mobile",
+    "section": "resources",
+    "source": [
+      358,
+      598
+    ],
+    "local": [
+      358,
+      598
+    ],
+    "compared": 214084,
+    "rawDifference": 0,
+    "perceptualDifference": 0
+  },
+  {
+    "viewport": "mobile",
+    "section": "footer",
+    "source": [
+      358,
+      2182
+    ],
+    "local": [
+      358,
+      2182
+    ],
+    "compared": 781156,
+    "rawDifference": 100058,
+    "perceptualDifference": 36889
+  }
+]

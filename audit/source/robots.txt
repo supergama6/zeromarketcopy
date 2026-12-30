@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://www.zeromarkets.com/sitemaps/global-index.xml

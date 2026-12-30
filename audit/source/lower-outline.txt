@@ -1,0 +1,222 @@
+0 div | mx-auto flex flex-col justify-between gap-4 px-7 xl:flex-row
+        h2 | font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-7 max-w-[400px] | Fund your account your way
+        p | text-[14px] leading-[1.2] lg:text-[16px] | Choose from a range of secure payment methods and start trading in minutes.
+        img | size-20 lg:size-25 | Google Pay
+        img | size-20 lg:size-25 | Apple Pay
+        img | size-20 lg:size-25 | Bank Transfer
+        img | size-20 lg:size-25 | VISA
+        img | size-20 lg:size-25 | Mastercard
+        img | size-20 lg:size-25 | Neteller
+1 div | h-20
+2 div | mx-auto  md:hidden
+        img | mx-auto mt-[-155px] h-auto w-[343px] max-w-full | ZERO Markets app trading chart on iPhone
+          h2 | text-[30px] leading-[1.1] xl:text-[36px] font-semibold | Take the markets with you
+          p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-100) | Download the ZERO Markets app to stay connected to global markets with real-time updates and the flexibility to trade wherever you are.
+            a → https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435
+              img | Download on the App Store
+            a → https://play.google.com/store/apps/details?id=com.zeromarkets
+              img | Get it on Google Play
+3 div | mx-auto hidden px-12 md:block
+            h2 | font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-5 | Take the markets with you
+            p | text-[14px] leading-[1.2] lg:text-[16px] mb-[30px] w-[360px] text-(--Surface-Dark-100) lg:w-[429px] | Download the ZERO Markets app to stay connected to global markets with real-time updates and the flexibility to trade wherever you are.
+              a → https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435
+                img | Apple Store
+              a → https://play.google.com/store/apps/details?id=com.zeromarkets
+                img | Google Play
+          img | h-auto w-full | Phone
+4 div | h-[148px]
+5 div | mx-auto px-12
+    p | text-[12px] leading-[1.2] md:text-[14px] mb-5 flex items-center justify-center font-semibold tracking-[2.8px] text-(--ZERO-Green-400) | OUR PLAN
+    h2 | text-[30px] leading-[1.1] xl:text-[36px] mb-[64px] text-center font-bold | Trading plans tailored to you
+              img | Asterisk
+            h3 | text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500) | Demo
+            p | text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200) | Practise trading in a risk-free environment using virtual funds and full platform access.
+            p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | / month
+              span | text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground | US$0
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Trade with virtual funds
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | No verification required
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Full platform access
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Instant account setup
+          a | h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-(--Main-ZERO-Green---500) bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) text-(--Main-ZERO-Surface-Light---200) flex w-full px-4 | Get started → https://trader.zeromarkets.com/sessions/signin
+          p | text-[14px] leading-[1.2] lg:text-[16px] pt-1 pb-3 text-center text-(--ZERO-Gray-950) | Most popular
+                img | Asterisk
+              h3 | text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500) | Standard
+              p | text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200) | Get started with a simple, versatile trading account offering competitive pricing.
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | or Equivalent
+                span | text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground | US$100.00
+                img | Outline Check Circle
+                p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Spreads from 1.0 pips
+                img | Outline Check Circle
+                p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | No Commission
+                img | Outline Check Circle
+                p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Full platform access
+                img | Outline Check Circle
+                p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Full product access
+            a | h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border-[2px] border-transparent bg-foreground text-[14px] leading-[1.2] text-(--Main-ZERO-Surface-Dark---800) hover:border-(--ZERO-Green-400) hover:bg-(--ZERO-Green-100) flex w-full | Get started → https://trader.zeromarkets.com/sessions/signin
+              img | Asterisk
+            h3 | text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500) | Super Zero
+            p | text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200) | Designed for experienced traders seeking raw spreads and low-cost execution.
+            p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | or Equivalent
+              span | text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground | US$100.00
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Spreads from 0.0 pips
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | US$5.0 Commission per lot
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Full platforms access
+              img | Outline Check Circle
+              p | text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200) | Tight, low-cost execution
+          a | h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-(--Main-ZERO-Green---500) bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) text-(--Main-ZERO-Surface-Light---200) flex w-full px-4 | Get started → https://trader.zeromarkets.com/sessions/signin
+          img | Arrow Back
+          img | Arrow Forward
+6 div | h-[200px]
+7 section | -mx-3  bg-cover bg-center px-[60px] py-25
+        p | mb-4 flex items-center gap-3 leading-[1.2] font-semibold tracking-[0.2em] text-(--ZERO-Green-500-Base) uppercase mb-5 text-[14px] | WORLD CLASS PLATFORM
+        h2 | text-[36px] leading-[1.1] font-bold | Trade on your preferred platform
+      a | h-12 cursor-pointer items-center justify-center text-center transition-all duration-200 rounded-[20px] py-2 hover:bg-(--ZERO-Gray-200) hover:text-(--Main-ZERO-Surface-Dark---800) flex gap-1 bg-(--Surface-Dark-700) px-4 text-[14px] font-semibold tracking-[0.2em] text-[#8A99A8] uppercase w-auto | COMPARE PLATFORMS → /platforms/
+      a | flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5 → /platforms/zero-app/
+          h3 | text-[30px] leading-[1.1] font-semibold | ZERO Markets App
+          p | min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8] | Trade and manage your positions on iOS and Android.
+      a | flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5 → /platforms/trading-view/
+          h3 | text-[30px] leading-[1.1] font-semibold | TradingView
+          p | min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8] | Advanced charting and direct trading from your ZERO Markets account.
+      a | flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5 → /platforms/metatrader-5/
+          h3 | text-[30px] leading-[1.1] font-semibold | MetaTrader 5 ( MT5)
+          p | min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8] | Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.
+      a | flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5 → /platforms/metatrader-4/
+          h3 | text-[30px] leading-[1.1] font-semibold | MetaTrader 4 (MT4)
+          p | min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8] | The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..
+      a | flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5 → /platforms/blackarrow/
+          h3 | text-[30px] leading-[1.1] font-semibold | BlackArrow
+          p | min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8] | Institutional-grade tools and automation in one customisable trading platform.
+8 section | px-12 py-[90px]
+          p | mb-4 flex items-center gap-3 font-semibold tracking-[0.2em] text-(--ZERO-Green-500-Base) uppercase text-[14px] | LIVE CHAT
+          h2 | mb-2 leading-[1.1] font-bold text-[36px] | We speak your language!
+          p | leading-[1.2] text-[#8A99A8] text-[16px] | Got a question? Join our Live Chat.
+          button | mt-6 cursor-pointer rounded-full bg-(--ZERO-Green-500-Base) px-6 py-3 text-[14px] font-semibold text-(--Main-ZERO-Surface-Dark---800) disabled:cursor-wait disabled:opacity-60 | Live chat now
+              h3 | font-semibold text-[20px] | ZERO Markets
+              p | text-[12px] text-(--ZERO-Green-500-Base) | • Online
+            p | max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8] | Hi there! Welcome to ZERO Markets. How can we help you today?
+            span | text-[14px] leading-[1.2] text-[#8A99A8] | 10:32
+            p | max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_0_12px] bg-(--ZERO-Green-500-Base) text-(--Main-ZERO-Surface-Dark---800) | Hi! How can I open a trading account?
+            span | text-[14px] leading-[1.2] text-[#8A99A8] | 10:32
+            p | max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8] | Great question! Once you’ve completed our identity verification and passed our suitability assessment, you can open a trading account directly from your Client Portal.
+            span | text-[14px] leading-[1.2] text-[#8A99A8] | 10:32
+            p | max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_0_12px] bg-(--ZERO-Green-500-Base) text-(--Main-ZERO-Surface-Dark---800) | Ok, thank you!
+            span | text-[14px] leading-[1.2] text-[#8A99A8] | 10:32
+            p | max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8] | ...
+            span | text-[14px] leading-[1.2] text-[#8A99A8] | 10:32
+          button | flex min-h-12 w-full cursor-pointer items-center justify-between gap-4 rounded-[20px] bg-[#1A222B] p-4 text-left text-[14px] text-(--Surface-Dark-200) focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) | Type your message
+9 div | h-15
+10 div | mx-auto h-full px-12
+        h2 | font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-4 | New to trading?
+        p | text-[14px] leading-[1.2] lg:text-[16px] mb-6 w-[460px] | Use a demo account to practise trading with virtual funds and build confidence before moving to live trading.
+          a | h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] bg-(--ZERO-Green-500-Base) py-2 text-sm text-(--Main-ZERO-Surface-Dark---800) hover:bg-(--ZERO-Green-300) flex px-4 w-[208px] | Open account → https://trader.zeromarkets.com/sessions/signup
+          a | h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-foreground bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) flex px-4 w-[208px] | Free demo → https://trader.zeromarkets.com/sessions/signin
+11 div | h-30
+12 div
+    p | text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5 | TESTIMONIALS
+    h2 | text-[30px] leading-[1.1] xl:text-[36px] mb-8 text-center font-bold sm:mb-10 | Trusted by our community
+13 div | h-[100px]
+14 aside | bg-background px-4 pb-6 text-(--ZERO-Gray-400) sm:px-10 sm:pb-8
+      p | scroll-mt-6 wrap-break-word | home-footnote-1 | 1 & 2 commission applies
+15 div | rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3
+            img | my-[10px] | Bolt
+            img | Arrow Outward
+        p | my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase | 24/5 Support
+        p | text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px] | Our multilingual support team is available 24/5 to assist with your enquiries.
+            img | my-[10px] | Help
+            img | Arrow Outward
+        p | my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase | Got any questions?
+        p | text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px] | Visit our FAQ page for quick answers, or get in touch with our team for support.
+            img | my-[10px] | Notification
+            img | Arrow Outward
+        p | my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase | Market analysis
+        p | text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px] | Explore market news, insights and analysis on our blog, and follow us on social media for the latest updates on global markets.
+16 div | h-[30px]
+17 div | S:1
+          a → /
+            img | zeromarkets
+        nav | grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 xl:grid-cols-6
+              a | hover:text-(--ZERO-Green-400) | Trading → /trading/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Forex → /trading/forex/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Commodities → /trading/commodities/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Metals → /trading/metals/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Indices → /trading/indices/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Shares → /trading/shares/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Cryptocurrencies → /trading/crypto/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | ETFs → /trading/etfs/
+              a | hover:text-(--ZERO-Green-400) | Platforms & Tools → /platforms/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | ZERO App → /platforms/zero-app/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | TradingView → /platforms/trading-view/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | MetaTrader 5 → /platforms/metatrader-5/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | MetaTrader 4 → /platforms/metatrader-4/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | BlackArrow → /platforms/blackarrow/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Autochartist → /tools/autochartist/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Economic Calendar → /tools/economic-calendar/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Forex VPS → /tools/forex-vps/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Pip Calculator → /tools/pip-calculator/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Copy Trading → /tools/copy-trading/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Social Trading → /tools/social-trading/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | PAMM → /tools/pamm/
+              a | hover:text-(--ZERO-Green-400) | Pricing → /pricing/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Spreads → /pricing/spreads/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Swap Rates → /pricing/swap-rates/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Trading Hours → /pricing/trading-hours/
+              a | hover:text-(--ZERO-Green-400) | Accounts → /accounts/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Standard Account → /accounts/standard-account/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Super Zero Account → /accounts/super-zero-account/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Islamic Account → /accounts/islamic-account/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Deposit Funds → /accounts/deposit-funds/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Withdraw Funds → /accounts/withdrawal-funds/
+              a | hover:text-(--ZERO-Green-400) | Support → /support/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | FAQ → /support/faq/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Contact Us → /support/contact-us/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Live Support → /support/live-support/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Video Tutorials → /education/video-tutorials/
+              a | hover:text-(--ZERO-Green-400) | About → /about-us/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Why ZERO Markets → /about-us/why-zero-markets/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Partners → /about-us/partner/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Regulation & Client Funds → /about-us/regulation-client-funds/
+                a | block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200) | Legal Documents → /about-us/legal-documents/
+            a → https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt
+              img | instagram
+            a → https://www.facebook.com/ZeroMarkets
+              img | facebook
+            a → https://x.com/ZEROmarkets
+              img | twitter
+            a → https://api.whatsapp.com/send?phone=61493062952
+              img | whatsapp
+            a → https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ
+              img | youtube
+            a → https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435
+              img | Apple Store
+            a → https://play.google.com/store/apps/details?id=com.zeromarkets
+              img | Google Play
+            a → /assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf
+              div | flex items-center text-[14px] leading-[1.2] text-(--ZERO-Gray-400) hover:text-(--Main-ZERO-Surface-Light---200) | Client Agreement
+            a → /assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf
+              div | flex items-center text-[14px] leading-[1.2] text-(--ZERO-Gray-400) hover:text-(--Main-ZERO-Surface-Light---200) | Privacy policy
+          p | text-[12px] leading-[1.2] md:text-[14px] text-(--ZERO-Gray-400) | © 2026 ZERO Markets. All rights reserved.
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | Derivatives are leveraged products with a high level of risk and may not be suitable for all investors. You could lose all of the funds you deposit. Commissions, spreads, interest, platform fees, dividend adjustments, variation margin and other charges may apply.
+          strong | font-bold | Risk warning:
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | This website is for general information only. It is not financial advice, does not take into account your objectives, financial situation or needs, and is not an offer or solicitation to trade. It is not intended for any person in a jurisdiction where its use would be contrary to local law. You access this website on your own initiative and are responsible for complying with local laws.
+          strong | font-bold | General information:
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | ZERO Markets is a trading name used by separate legal entities in different jurisdictions. Your service provider and counterparty is the entity named in your client agreement. Unless your client agreement states otherwise, accounts opened through this website are provided by Zero Markets LLC. Please read your client agreement and legal documents carefully before trading, so you understand which entity you are contracting with, how it is regulated and which protections apply. If anything is unclear, contact us before you trade.
+          strong | font-bold | Your service provider:
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | The entities below are listed for information only. This does not mean you are, or will become, a client of any of them, and one entity's licence does not extend to another. Each entity provides services only within the scope of its own licence or registration. Clients of Zero Markets LLC do not have access to the regulatory protections, dispute resolution schemes or compensation arrangements available to clients of the other entities, including those in Australia and New Zealand.
+          strong | font-bold | Group entities:
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | (ABN 94 125 113 117, AFSL 313016) is authorised and regulated by ASIC and offers derivatives only to residents of Australia.
+          strong | font-bold | Zero Markets Australia Pty Ltd
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | (NZBN 9429046269300, FSP 569807) is licensed and regulated by the FMA and offers derivatives only to residents of New Zealand.
+          strong | font-bold | Zero Markets (NZ) Limited
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | is licensed as an Investment Dealer by the Financial Services Commission of Mauritius (Licence No. GB21026308).
+          strong | font-bold | Zero Financial Ltd
+        p | text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4 | is incorporated in St. Vincent and the Grenadines (registration number 503 LLC 2020) and does not hold a licence from any of the regulators named above.
+          strong | font-bold | Zero Markets LLC
+        p | text-[12px] leading-[1.2] md:text-[14px] text-(--ZERO-Gray-400) | We do not accept residents of Canada, the United States, European Union Member States, Malaysia, Indonesia or Thailand, or of jurisdictions subject to FATF high-risk measures or international sanctions, including Afghanistan, Cuba, Iraq, Iran, Liberia, Libya, Myanmar, North Korea, Palestine, Russia, Somalia, Sudan, Syria and Yemen.
+          strong | font-bold | Restricted jurisdictions:

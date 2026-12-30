@@ -1,0 +1,2771 @@
+{
+  "nodes": [
+    {
+      "tag": "div",
+      "class": "mx-auto flex flex-col justify-between gap-4 px-7 xl:flex-row",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "flex h-[406px] flex-1 justify-between  rounded-[20px] bg-cover bg-no-repeat py-9 pr-[15px] pl-5 lg:pr-[30px] lg:pl-10",
+          "style": "background-image:url(/assets/images/homepage/fund-account-bg.png)",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "max-w-[540px] self-end",
+              "text": "",
+              "children": [
+                {
+                  "tag": "h2",
+                  "class": "font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-7 max-w-[400px]",
+                  "text": "Fund your account your way",
+                  "children": []
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[14px] leading-[1.2] lg:text-[16px]",
+                  "text": "Choose from a range of secure payment methods and start trading in minutes.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "grid shrink-0 grid-cols-3 gap-3 self-end lg:gap-4",
+              "text": "",
+              "children": [
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-google-pay-card.png&w=3840&q=75",
+                  "alt": "Google Pay",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-apple-pay-card.png&w=3840&q=75",
+                  "alt": "Apple Pay",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-bank-transfer-card.png&w=3840&q=75",
+                  "alt": "Bank Transfer",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-visa-card.png&w=3840&q=75",
+                  "alt": "VISA",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-mastercard-card.png&w=3840&q=75",
+                  "alt": "Mastercard",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "img",
+                  "class": "size-20 lg:size-25",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Ffund-account-neteller-card.png&w=3840&q=75",
+                  "alt": "Neteller",
+                  "width": "100",
+                  "height": "100",
+                  "text": "",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-20",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "div",
+      "class": "mx-auto  md:hidden",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "mx-auto max-w-[480px] pt-[125px] pb-[30px]",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "flex min-h-[528px] flex-col rounded-[24px] bg-(--Main-ZERO-Surface-Dark---800) bg-cover bg-center pb-6",
+              "style": "background-image:url(/assets/images/homepage/mobile/download-app-gradient-background.png)",
+              "text": "",
+              "children": [
+                {
+                  "tag": "img",
+                  "class": "mx-auto mt-[-155px] h-auto w-[343px] max-w-full",
+                  "style": "color:transparent",
+                  "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fmobile%2Fdownload-app-phone-mockup.png&w=3840&q=75",
+                  "alt": "ZERO Markets app trading chart on iPhone",
+                  "width": "686",
+                  "height": "842",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "class": "mt-[34px] flex flex-col gap-4 px-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h2",
+                      "class": "text-[30px] leading-[1.1] xl:text-[36px] font-semibold",
+                      "text": "Take the markets with you",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-100)",
+                      "text": "Download the ZERO Markets app to stay connected to global markets with real-time updates and the flexibility to trade wherever you are.",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex flex-wrap gap-2",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "href": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/homepage/download-app-apple-store.svg",
+                              "alt": "Download on the App Store",
+                              "width": "135",
+                              "height": "40",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://play.google.com/store/apps/details?id=com.zeromarkets",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/homepage/download-app-google-play.svg",
+                              "alt": "Get it on Google Play",
+                              "width": "135",
+                              "height": "40",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "mx-auto hidden px-12 md:block",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "relative ",
+          "style": "max-width:none;min-height:500px;height:620px",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "grid h-full grid-cols-[55.76%_28.79%_15.45%] grid-rows-[9.03%_14.68%_64.52%_11.77%]",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "col-span-3 col-start-1 row-start-3 flex items-center overflow-hidden rounded-[28px] bg-[#0E151C] bg-cover bg-center bg-no-repeat px-8 lg:px-[60px]",
+                  "style": "background-image:url(/assets/images/homepage/download-app-background.png)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-5",
+                          "text": "Take the markets with you",
+                          "children": []
+                        },
+                        {
+                          "tag": "p",
+                          "class": "text-[14px] leading-[1.2] lg:text-[16px] mb-[30px] w-[360px] text-(--Surface-Dark-100) lg:w-[429px]",
+                          "text": "Download the ZERO Markets app to stay connected to global markets with real-time updates and the flexibility to trade wherever you are.",
+                          "children": []
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex gap-2",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "href": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/homepage/download-app-apple-store.svg",
+                                  "alt": "Apple Store",
+                                  "width": "135",
+                                  "height": "40",
+                                  "text": "",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "a",
+                              "href": "https://play.google.com/store/apps/details?id=com.zeromarkets",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/homepage/download-app-google-play.svg",
+                                  "alt": "Google Play",
+                                  "width": "135",
+                                  "height": "40",
+                                  "text": "",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "col-start-2 row-span-2 row-start-2 self-start",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "class": "h-auto w-full",
+                      "style": "color:transparent",
+                      "src": "/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fdownload-app-phone.0io_im1u14vva.png&w=1920&q=75",
+                      "alt": "Phone",
+                      "width": "768",
+                      "height": "1024",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-[148px]",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "div",
+      "class": "mx-auto px-12",
+      "text": "",
+      "children": [
+        {
+          "tag": "p",
+          "class": "text-[12px] leading-[1.2] md:text-[14px] mb-5 flex items-center justify-center font-semibold tracking-[2.8px] text-(--ZERO-Green-400)",
+          "text": "OUR PLAN",
+          "children": [
+            {
+              "tag": "span",
+              "class": "mr-3 size-2 rounded-full bg-(--ZERO-Green-400)",
+              "text": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "h2",
+          "class": "text-[30px] leading-[1.1] xl:text-[36px] mb-[64px] text-center font-bold",
+          "text": "Trading plans tailored to you",
+          "children": []
+        },
+        {
+          "tag": "div",
+          "class": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) py-3",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "relative flex scrollbar-none gap-3 overflow-auto px-3",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "min-w-[360px] flex-1 self-end rounded-[20px] bg-(--Surface-Dark-700) p-5",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "mb-6",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "mb-6 flex size-10 items-center justify-center rounded-[12px] bg-(--Surface-Dark-400)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/asterisk.svg",
+                              "alt": "Asterisk",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "h3",
+                          "class": "text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500)",
+                          "text": "Demo",
+                          "children": []
+                        },
+                        {
+                          "tag": "p",
+                          "class": "text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200)",
+                          "text": "Practise trading in a risk-free environment using virtual funds and full platform access.",
+                          "children": []
+                        },
+                        {
+                          "tag": "p",
+                          "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                          "text": "/ month",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "class": "text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground",
+                              "text": "US$0",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "-mx-5 mb-6 py-2",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 pb-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Trade with virtual funds",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "No verification required",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Full platform access",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 px-7 pt-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Instant account setup",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "a",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-(--Main-ZERO-Green---500) bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) text-(--Main-ZERO-Surface-Light---200) flex w-full px-4",
+                      "href": "https://trader.zeromarkets.com/sessions/signin",
+                      "text": "Get started",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "min-w-[360px] flex-1 rounded-[20px] bg-(--Main-ZERO-Green---500) p-1",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "class": "text-[14px] leading-[1.2] lg:text-[16px] pt-1 pb-3 text-center text-(--ZERO-Gray-950)",
+                      "text": "Most popular",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "class": "rounded-[20px] bg-(--Surface-Dark-700) p-5",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "mb-6",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "mb-6 flex size-10 items-center justify-center rounded-[12px] bg-(--Surface-Dark-400)",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/asterisk.svg",
+                                  "alt": "Asterisk",
+                                  "width": "20",
+                                  "height": "20",
+                                  "text": "",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "h3",
+                              "class": "text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500)",
+                              "text": "Standard",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200)",
+                              "text": "Get started with a simple, versatile trading account offering competitive pricing.",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "or Equivalent",
+                              "children": [
+                                {
+                                  "tag": "span",
+                                  "class": "text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground",
+                                  "text": "US$100.00",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "-mx-5 mb-6 py-2",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 pb-3",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/outline-check-circle.svg",
+                                  "alt": "Outline Check Circle",
+                                  "width": "20",
+                                  "height": "20",
+                                  "text": "",
+                                  "children": []
+                                },
+                                {
+                                  "tag": "p",
+                                  "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                                  "text": "Spreads from 1.0 pips",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/outline-check-circle.svg",
+                                  "alt": "Outline Check Circle",
+                                  "width": "20",
+                                  "height": "20",
+                                  "text": "",
+                                  "children": []
+                                },
+                                {
+                                  "tag": "p",
+                                  "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                                  "text": "No Commission",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/outline-check-circle.svg",
+                                  "alt": "Outline Check Circle",
+                                  "width": "20",
+                                  "height": "20",
+                                  "text": "",
+                                  "children": []
+                                },
+                                {
+                                  "tag": "p",
+                                  "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                                  "text": "Full platform access",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "div",
+                              "class": "flex items-center gap-3 px-7 pt-3",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "img",
+                                  "style": "color:transparent",
+                                  "src": "/assets/images/outline-check-circle.svg",
+                                  "alt": "Outline Check Circle",
+                                  "width": "20",
+                                  "height": "20",
+                                  "text": "",
+                                  "children": []
+                                },
+                                {
+                                  "tag": "p",
+                                  "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                                  "text": "Full product access",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border-[2px] border-transparent bg-foreground text-[14px] leading-[1.2] text-(--Main-ZERO-Surface-Dark---800) hover:border-(--ZERO-Green-400) hover:bg-(--ZERO-Green-100) flex w-full",
+                          "href": "https://trader.zeromarkets.com/sessions/signin",
+                          "text": "Get started",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "min-w-[360px] flex-1 self-end rounded-[20px] bg-(--Surface-Dark-700) p-5",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "mb-6",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "mb-6 flex size-10 items-center justify-center rounded-[12px] bg-(--Surface-Dark-400)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/asterisk.svg",
+                              "alt": "Asterisk",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "h3",
+                          "class": "text-[26px] leading-[1.2] lg:text-[30px] lg:leading-[1.1] mb-6 font-light text-(--Main-ZERO-Green---500)",
+                          "text": "Super Zero",
+                          "children": []
+                        },
+                        {
+                          "tag": "p",
+                          "class": "text-[14px] leading-[1.2] lg:text-[16px] mb-6 text-(--Surface-Dark-200)",
+                          "text": "Designed for experienced traders seeking raw spreads and low-cost execution.",
+                          "children": []
+                        },
+                        {
+                          "tag": "p",
+                          "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                          "text": "or Equivalent",
+                          "children": [
+                            {
+                              "tag": "span",
+                              "class": "text-[20px] leading-[1.2] lg:text-[24px] font-semibold text-foreground",
+                              "text": "US$100.00",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "-mx-5 mb-6 py-2",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 pb-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Spreads from 0.0 pips",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "US$5.0 Commission per lot",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 border-b border-(--Main-ZERO-Gray---700) px-7 py-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Full platforms access",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex items-center gap-3 px-7 pt-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/outline-check-circle.svg",
+                              "alt": "Outline Check Circle",
+                              "width": "20",
+                              "height": "20",
+                              "text": "",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[14px] leading-[1.2] lg:text-[16px] text-(--Surface-Dark-200)",
+                              "text": "Tight, low-cost execution",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "a",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-(--Main-ZERO-Green---500) bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) text-(--Main-ZERO-Surface-Light---200) flex w-full px-4",
+                      "href": "https://trader.zeromarkets.com/sessions/signin",
+                      "text": "Get started",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "mt-4 flex items-center justify-center gap-[10px] lg:hidden",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-10 cursor-pointer items-center justify-center bg-cover bg-center bg-no-repeat",
+                  "style": "background-image:url(/assets/images/homepage/arrow-border-bg.png)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/arrow-back.svg",
+                      "alt": "Arrow Back",
+                      "width": "24",
+                      "height": "24",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex h-10 items-center gap-4 rounded-full bg-cover bg-no-repeat p-4",
+                  "style": "background-image:url(/assets/images/homepage/homepage-banner-carousel-btn-bg.png)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "size-2 cursor-pointer rounded-full bg-foreground",
+                      "text": "",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "class": "size-2 cursor-pointer rounded-full bg-(--ZERO-Green-400)",
+                      "text": "",
+                      "children": []
+                    },
+                    {
+                      "tag": "div",
+                      "class": "size-2 cursor-pointer rounded-full bg-foreground",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex size-10 cursor-pointer items-center justify-center bg-cover bg-center bg-no-repeat",
+                  "style": "background-image:url(/assets/images/homepage/arrow-border-bg.png)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/arrow-forward.svg",
+                      "alt": "Arrow Forward",
+                      "width": "24",
+                      "height": "24",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-[200px]",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "section",
+      "class": "-mx-3  bg-cover bg-center px-[60px] py-25",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "mb-6 flex flex-wrap items-end justify-between gap-7 py-10",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "text": "",
+              "children": [
+                {
+                  "tag": "p",
+                  "class": "mb-4 flex items-center gap-3 leading-[1.2] font-semibold tracking-[0.2em] text-(--ZERO-Green-500-Base) uppercase mb-5 text-[14px]",
+                  "text": "WORLD CLASS PLATFORM",
+                  "children": [
+                    {
+                      "tag": "span",
+                      "class": "size-2 shrink-0 rounded-full bg-(--ZERO-Green-500-Base)",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "class": "text-[36px] leading-[1.1] font-bold",
+                  "text": "Trade on your preferred platform",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "h-12 cursor-pointer items-center justify-center text-center transition-all duration-200 rounded-[20px] py-2 hover:bg-(--ZERO-Gray-200) hover:text-(--Main-ZERO-Surface-Dark---800) flex gap-1 bg-(--Surface-Dark-700) px-4 text-[14px] font-semibold tracking-[0.2em] text-[#8A99A8] uppercase w-auto",
+              "href": "/platforms/",
+              "text": "COMPARE PLATFORMS",
+              "children": [
+                {
+                  "tag": "img",
+                  "class": "shrink-0",
+                  "style": "color:transparent",
+                  "src": "/assets/images/platforms/zero-app/icon-arrow-right.svg",
+                  "width": "24",
+                  "height": "24",
+                  "text": "",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "div",
+          "class": "relative flex scrollbar-none gap-3 overflow-x-auto ",
+          "text": "",
+          "children": [
+            {
+              "tag": "a",
+              "class": "flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5",
+              "href": "/platforms/zero-app/",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-[60px] shrink-0 items-center justify-center rounded-[20px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/homepage/platforms/zero.svg",
+                      "width": "36",
+                      "height": "24",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "text-[30px] leading-[1.1] font-semibold",
+                      "text": "ZERO Markets App",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8]",
+                      "text": "Trade and manage your positions on iOS and Android.",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5",
+              "href": "/platforms/trading-view/",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-[60px] shrink-0 items-center justify-center rounded-[20px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/homepage/platforms/tradingview.svg",
+                      "width": "36",
+                      "height": "19",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "text-[30px] leading-[1.1] font-semibold",
+                      "text": "TradingView",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8]",
+                      "text": "Advanced charting and direct trading from your ZERO Markets account.",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5",
+              "href": "/platforms/metatrader-5/",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-[60px] shrink-0 items-center justify-center rounded-[20px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/homepage/platforms/mt5.svg",
+                      "width": "36",
+                      "height": "36",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "text-[30px] leading-[1.1] font-semibold",
+                      "text": "MetaTrader 5 ( MT5)",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8]",
+                      "text": "Fast execution, advanced charting and Expert Advisors, with access to a wide range of global markets across desktop, web and mobile.",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5",
+              "href": "/platforms/metatrader-4/",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-[60px] shrink-0 items-center justify-center rounded-[20px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "class": "translate-x-0.5",
+                      "style": "color:transparent",
+                      "src": "/assets/images/homepage/platforms/mt4.svg",
+                      "width": "40",
+                      "height": "40",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "text-[30px] leading-[1.1] font-semibold",
+                      "text": "MetaTrader 4 (MT4)",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8]",
+                      "text": "The classic trading platform, with one-click trading and Expert Advisors, across desktop, web and mobile ..",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "a",
+              "class": "flex shrink-0 flex-col justify-between rounded-[28px] bg-(--Surface-Dark-700) shadow-[0_16px_40px_rgba(0,0,0,0.08)] outline-offset-4 focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base) h-[360px] w-[321px] p-5",
+              "href": "/platforms/blackarrow/",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex size-[60px] shrink-0 items-center justify-center rounded-[20px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "img",
+                      "style": "color:transparent",
+                      "src": "/assets/images/homepage/platforms/blackarrow.svg",
+                      "width": "37",
+                      "height": "32",
+                      "text": "",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-4",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "h3",
+                      "class": "text-[30px] leading-[1.1] font-semibold",
+                      "text": "BlackArrow",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "min-h-[77px] text-[16px] leading-[1.2] text-[#8A99A8]",
+                      "text": "Institutional-grade tools and automation in one customisable trading platform.",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "section",
+      "class": "px-12 py-[90px]",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "flex rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) gap-3 rounded-[40px] p-3 max-lg:flex-col",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "overflow-hidden rounded-[20px] bg-(--Surface-Dark-700) bg-cover bg-center min-h-[593px] min-w-0 flex-1 rounded-[24px]",
+              "style": "background-image:url(/assets/images/homepage/live-chat-languages.png)",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "p-6",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "p",
+                      "class": "mb-4 flex items-center gap-3 font-semibold tracking-[0.2em] text-(--ZERO-Green-500-Base) uppercase text-[14px]",
+                      "text": "LIVE CHAT",
+                      "children": [
+                        {
+                          "tag": "span",
+                          "class": "size-2 rounded-full bg-(--ZERO-Green-500-Base)",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "h2",
+                      "class": "mb-2 leading-[1.1] font-bold text-[36px]",
+                      "text": "We speak your language!",
+                      "children": []
+                    },
+                    {
+                      "tag": "p",
+                      "class": "leading-[1.2] text-[#8A99A8] text-[16px]",
+                      "text": "Got a question? Join our Live Chat.",
+                      "children": []
+                    },
+                    {
+                      "tag": "button",
+                      "class": "mt-6 cursor-pointer rounded-full bg-(--ZERO-Green-500-Base) px-6 py-3 text-[14px] font-semibold text-(--Main-ZERO-Surface-Dark---800) disabled:cursor-wait disabled:opacity-60",
+                      "text": "Live chat now",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "flex min-w-0 flex-1 flex-col rounded-[20px] bg-(--Surface-Dark-700) rounded-[24px] p-6",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "border-b border-[#212B38] pb-5 pt-[10px]",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex items-center gap-4",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "span",
+                          "class": "flex size-10 shrink-0 items-center justify-center rounded-[12px] bg-(--Surface-Dark-400)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/homepage/live-chat-headset.svg",
+                              "width": "24",
+                              "height": "24",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "div",
+                          "class": "flex flex-col gap-[4px]",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "h3",
+                              "class": "font-semibold text-[20px]",
+                              "text": "ZERO Markets",
+                              "children": []
+                            },
+                            {
+                              "tag": "p",
+                              "class": "text-[12px] text-(--ZERO-Green-500-Base)",
+                              "text": "• Online",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-1 flex-col justify-between gap-1 py-4",
+                  "aria-label": "Example support conversation",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col gap-1 items-start",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8]",
+                          "text": "Hi there! Welcome to ZERO Markets. How can we help you today?",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "text-[14px] leading-[1.2] text-[#8A99A8]",
+                          "text": "10:32",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col gap-1 items-end",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_0_12px] bg-(--ZERO-Green-500-Base) text-(--Main-ZERO-Surface-Dark---800)",
+                          "text": "Hi! How can I open a trading account?",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "text-[14px] leading-[1.2] text-[#8A99A8]",
+                          "text": "10:32",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col gap-1 items-start",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8]",
+                          "text": "Great question! Once you’ve completed our identity verification and passed our suitability assessment, you can open a trading account directly from your Client Portal.",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "text-[14px] leading-[1.2] text-[#8A99A8]",
+                          "text": "10:32",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col gap-1 items-end",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_0_12px] bg-(--ZERO-Green-500-Base) text-(--Main-ZERO-Surface-Dark---800)",
+                          "text": "Ok, thank you!",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "text-[14px] leading-[1.2] text-[#8A99A8]",
+                          "text": "10:32",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col gap-1 items-start",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "p",
+                          "class": "max-w-full px-5 py-3 text-[14px] leading-[1.2] rounded-[12px_12px_12px_0] bg-[#1A222B] text-[#8A99A8]",
+                          "text": "...",
+                          "children": []
+                        },
+                        {
+                          "tag": "span",
+                          "class": "text-[14px] leading-[1.2] text-[#8A99A8]",
+                          "text": "10:32",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "border-t border-[#212B38] pt-[10px]",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "class": "flex min-h-12 w-full cursor-pointer items-center justify-between gap-4 rounded-[20px] bg-[#1A222B] p-4 text-left text-[14px] text-(--Surface-Dark-200) focus-visible:outline-2 focus-visible:outline-(--ZERO-Green-500-Base)",
+                      "text": "Type your message",
+                      "children": [
+                        {
+                          "tag": "img",
+                          "style": "color:transparent",
+                          "src": "/assets/images/homepage/live-chat-send.svg",
+                          "width": "24",
+                          "height": "24",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-15",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "div",
+      "class": "mx-auto h-full px-12",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "relative ",
+          "style": "max-width:none;min-height:380px;height:490px",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "h-full rounded-[24px] bg-cover bg-center bg-no-repeat px-6 py-12 lg:px-12",
+              "style": "background-image:url(/assets/images/homepage/demo-account-background.png)",
+              "text": "",
+              "children": [
+                {
+                  "tag": "h2",
+                  "class": "font-bold text-[30px] leading-[1.1] xl:text-[36px] mb-4",
+                  "text": "New to trading?",
+                  "children": []
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[14px] leading-[1.2] lg:text-[16px] mb-6 w-[460px]",
+                  "text": "Use a demo account to practise trading with virtual funds and build confidence before moving to live trading.",
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "class": "flex gap-2",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] bg-(--ZERO-Green-500-Base) py-2 text-sm text-(--Main-ZERO-Surface-Dark---800) hover:bg-(--ZERO-Green-300) flex px-4 w-[208px]",
+                      "href": "https://trader.zeromarkets.com/sessions/signup",
+                      "text": "Open account",
+                      "children": []
+                    },
+                    {
+                      "tag": "a",
+                      "class": "h-12 cursor-pointer items-center justify-center text-center font-bold transition-all duration-200 rounded-[20px] border border-foreground bg-[rgba(20,28,32,0.50)] py-2 text-sm hover:border-(--ZERO-Green-400) hover:bg-(--Main-ZERO-Gray---700) flex px-4 w-[208px]",
+                      "href": "https://trader.zeromarkets.com/sessions/signin",
+                      "text": "Free demo",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-30",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "children": [
+        {
+          "tag": "p",
+          "class": "text-[12px] leading-[1.2] md:text-[14px] mb-4 flex items-center justify-center font-semibold text-(--ZERO-Green-400) sm:mb-5",
+          "text": "TESTIMONIALS",
+          "children": [
+            {
+              "tag": "span",
+              "class": "mr-3 size-2 rounded-full bg-(--ZERO-Green-400)",
+              "text": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "h2",
+          "class": "text-[30px] leading-[1.1] xl:text-[36px] mb-8 text-center font-bold sm:mb-10",
+          "text": "Trusted by our community",
+          "children": []
+        },
+        {
+          "tag": "div",
+          "class": "-mx-4 sm:-mx-3",
+          "text": "",
+          "children": []
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-[100px]",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "aside",
+      "class": "bg-background px-4 pb-6 text-(--ZERO-Gray-400) sm:px-10 sm:pb-8",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "space-y-2 border-t border-(--Surface-Dark-400) pt-6 text-[11px] italic sm:text-[12px]",
+          "text": "",
+          "children": [
+            {
+              "tag": "p",
+              "class": "scroll-mt-6 wrap-break-word",
+              "id": "home-footnote-1",
+              "text": "1 & 2 commission applies",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "rounded-[28px] bg-(--Main-ZERO-Surface-Dark---800) p-3",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "flex flex-col gap-3 rounded-[20px] bg-(--Surface-Dark-700) p-3 md:flex-row",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "group flex-1 rounded-[20px] border border-transparent p-4 transition-all duration-200 hover:border-[rgba(44,57,62,0.50)] hover:bg-(--Surface-Dark-600) sm:p-5",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "size-10 overflow-hidden rounded-[12px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col items-center justify-center transition-all duration-200 group-hover:translate-y-[-30px]",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "img",
+                          "class": "my-[10px]",
+                          "style": "color:transparent",
+                          "src": "/assets/images/support_agent.svg",
+                          "alt": "Bolt",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        },
+                        {
+                          "tag": "img",
+                          "style": "color:transparent",
+                          "src": "/assets/images/arrow-outward.svg",
+                          "alt": "Arrow Outward",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase",
+                  "text": "24/5 Support",
+                  "children": []
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px]",
+                  "text": "Our multilingual support team is available 24/5 to assist with your enquiries.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "group flex-1 rounded-[20px] border border-transparent p-4 transition-all duration-200 hover:border-[rgba(44,57,62,0.50)] hover:bg-(--Surface-Dark-600) sm:p-5",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "size-10 overflow-hidden rounded-[12px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col items-center justify-center transition-all duration-200 group-hover:translate-y-[-30px]",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "img",
+                          "class": "my-[10px]",
+                          "style": "color:transparent",
+                          "src": "/assets/images/help.svg",
+                          "alt": "Help",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        },
+                        {
+                          "tag": "img",
+                          "style": "color:transparent",
+                          "src": "/assets/images/arrow-outward.svg",
+                          "alt": "Arrow Outward",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase",
+                  "text": "Got any questions?",
+                  "children": []
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px]",
+                  "text": "Visit our FAQ page for quick answers, or get in touch with our team for support.",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "group flex-1 rounded-[20px] border border-transparent p-4 transition-all duration-200 hover:border-[rgba(44,57,62,0.50)] hover:bg-(--Surface-Dark-600) sm:p-5",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "size-10 overflow-hidden rounded-[12px] bg-(--Surface-Dark-400)",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex flex-col items-center justify-center transition-all duration-200 group-hover:translate-y-[-30px]",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "img",
+                          "class": "my-[10px]",
+                          "style": "color:transparent",
+                          "src": "/assets/images/notification.svg",
+                          "alt": "Notification",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        },
+                        {
+                          "tag": "img",
+                          "style": "color:transparent",
+                          "src": "/assets/images/arrow-outward.svg",
+                          "alt": "Arrow Outward",
+                          "width": "20",
+                          "height": "20",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "my-5 text-[14px] leading-[1.2] font-bold text-(--Main-ZERO-Green---500) uppercase",
+                  "text": "Market analysis",
+                  "children": []
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[14px] leading-[1.2] text-(--Surface-Dark-200) group-hover:text-(--Surface-Dark-100) sm:text-[16px]",
+                  "text": "Explore market news, insights and analysis on our blog, and follow us on social media for the latest updates on global markets.",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tag": "div",
+      "class": "h-[30px]",
+      "text": "",
+      "children": []
+    },
+    {
+      "tag": "div",
+      "id": "S:1",
+      "text": "",
+      "children": [
+        {
+          "tag": "div",
+          "class": "overflow-hidden",
+          "text": "",
+          "children": [
+            {
+              "tag": "div",
+              "class": "relative z-10 rounded-[40px] bg-(--Surface-Dark-700) px-4 py-6 sm:p-10",
+              "text": "",
+              "children": [
+                {
+                  "tag": "div",
+                  "class": "flex h-[72px] items-center justify-center sm:justify-between",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "a",
+                      "href": "/",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "img",
+                          "style": "color:transparent",
+                          "src": "/assets/images/zeromarkets.svg",
+                          "alt": "zeromarkets",
+                          "width": "175",
+                          "height": "40",
+                          "text": "",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "my-6 h-px bg-(--ZERO-Gray-500)",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "nav",
+                  "class": "grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 xl:grid-cols-6",
+                  "aria-label": "Footer navigation",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/trading/",
+                              "text": "Trading",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/forex/",
+                                  "text": "Forex",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/commodities/",
+                                  "text": "Commodities",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/metals/",
+                                  "text": "Metals",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/indices/",
+                                  "text": "Indices",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/shares/",
+                                  "text": "Shares",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/crypto/",
+                                  "text": "Cryptocurrencies",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/trading/etfs/",
+                                  "text": "ETFs",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/platforms/",
+                              "text": "Platforms & Tools",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/platforms/zero-app/",
+                                  "text": "ZERO App",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/platforms/trading-view/",
+                                  "text": "TradingView",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/platforms/metatrader-5/",
+                                  "text": "MetaTrader 5",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/platforms/metatrader-4/",
+                                  "text": "MetaTrader 4",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/platforms/blackarrow/",
+                                  "text": "BlackArrow",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/autochartist/",
+                                  "text": "Autochartist",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/economic-calendar/",
+                                  "text": "Economic Calendar",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/forex-vps/",
+                                  "text": "Forex VPS",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/pip-calculator/",
+                                  "text": "Pip Calculator",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/copy-trading/",
+                                  "text": "Copy Trading",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/social-trading/",
+                                  "text": "Social Trading",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/tools/pamm/",
+                                  "text": "PAMM",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/pricing/",
+                              "text": "Pricing",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/pricing/spreads/",
+                                  "text": "Spreads",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/pricing/swap-rates/",
+                                  "text": "Swap Rates",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/pricing/trading-hours/",
+                                  "text": "Trading Hours",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/accounts/",
+                              "text": "Accounts",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/accounts/standard-account/",
+                                  "text": "Standard Account",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/accounts/super-zero-account/",
+                                  "text": "Super Zero Account",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/accounts/islamic-account/",
+                                  "text": "Islamic Account",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/accounts/deposit-funds/",
+                                  "text": "Deposit Funds",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/accounts/withdrawal-funds/",
+                                  "text": "Withdraw Funds",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/support/",
+                              "text": "Support",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/support/faq/",
+                                  "text": "FAQ",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/support/contact-us/",
+                                  "text": "Contact Us",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/support/live-support/",
+                                  "text": "Live Support",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/education/video-tutorials/",
+                                  "text": "Video Tutorials",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "min-w-0",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "h2",
+                          "class": "mb-4 text-[14px] leading-[1.4] font-bold text-(--Main-ZERO-Green---500)",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "a",
+                              "class": "hover:text-(--ZERO-Green-400)",
+                              "href": "/about-us/",
+                              "text": "About",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "ul",
+                          "class": "space-y-3",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/about-us/why-zero-markets/",
+                                  "text": "Why ZERO Markets",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/about-us/partner/",
+                                  "text": "Partners",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/about-us/regulation-client-funds/",
+                                  "text": "Regulation & Client Funds",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "tag": "li",
+                              "text": "",
+                              "children": [
+                                {
+                                  "tag": "a",
+                                  "class": "block py-1 text-[14px] leading-[1.4] text-(--Surface-Dark-100) hover:text-(--Main-ZERO-Surface-Light---200)",
+                                  "href": "/about-us/legal-documents/",
+                                  "text": "Legal Documents",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "my-6 h-px bg-(--ZERO-Gray-500)",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col items-center justify-between gap-4 md:flex-row md:gap-0",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex items-center gap-6 rounded-full bg-(--Surface-Dark-600) px-6 py-2",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "href": "https://www.instagram.com/zeromarkets?igsh=Y3psMG42cGwza3Vt",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/_next/image?url=%2Fassets%2Fimages%2FInstagram.png&w=48&q=75",
+                              "alt": "instagram",
+                              "width": "24",
+                              "height": "24",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://www.facebook.com/ZeroMarkets",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/_next/image?url=%2Fassets%2Fimages%2FFacebook.png&w=48&q=75",
+                              "alt": "facebook",
+                              "width": "24",
+                              "height": "24",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://x.com/ZEROmarkets",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/_next/image?url=%2Fassets%2Fimages%2FX.png&w=48&q=75",
+                              "alt": "twitter",
+                              "width": "24",
+                              "height": "24",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://api.whatsapp.com/send?phone=61493062952",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/Whatsapp.svg",
+                              "alt": "whatsapp",
+                              "width": "24",
+                              "height": "24",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://www.youtube.com/channel/UClhPu1CPwW0W26iPN1sKoWQ",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/assets/images/Youtube.svg",
+                              "alt": "youtube",
+                              "width": "24",
+                              "height": "17",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "class": "flex items-center gap-2",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "href": "https://apps.apple.com/us/app/zero-markets-trade-invest/id6505093435",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fapple-store.png&w=384&q=75",
+                              "alt": "Apple Store",
+                              "width": "135",
+                              "height": "40",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "https://play.google.com/store/apps/details?id=com.zeromarkets",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "img",
+                              "style": "color:transparent",
+                              "src": "/_next/image?url=%2Fassets%2Fimages%2Fhomepage%2Fgoogle-play.png&w=384&q=75",
+                              "alt": "Google Play",
+                              "width": "135",
+                              "height": "40",
+                              "text": "",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "class": "my-6 h-px bg-(--ZERO-Gray-500)",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "div",
+                  "class": "flex flex-col gap-[10px] sm:flex-row sm:gap-0 justify-between",
+                  "text": "",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "class": "flex gap-10 sm:gap-6",
+                      "text": "",
+                      "children": [
+                        {
+                          "tag": "a",
+                          "href": "/assets/pdf/(en)/Zero_Markets_LLC_Client_Agreement_29122026.pdf",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "flex items-center text-[14px] leading-[1.2] text-(--ZERO-Gray-400) hover:text-(--Main-ZERO-Surface-Light---200)",
+                              "text": "Client Agreement",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "tag": "a",
+                          "href": "/assets/pdf/(en)/Zero_Markets_LLC_Privacy_Policy_20112026.pdf",
+                          "text": "",
+                          "children": [
+                            {
+                              "tag": "div",
+                              "class": "flex items-center text-[14px] leading-[1.2] text-(--ZERO-Gray-400) hover:text-(--Main-ZERO-Surface-Light---200)",
+                              "text": "Privacy policy",
+                              "children": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "class": "text-[12px] leading-[1.2] md:text-[14px] text-(--ZERO-Gray-400)",
+                      "text": "© 2026 ZERO Markets. All rights reserved.",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "class": "pt-5 pb-4 sm:px-6 sm:pt-10 sm:pb-3",
+              "text": "",
+              "children": [
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "Derivatives are leveraged products with a high level of risk and may not be suitable for all investors. You could lose all of the funds you deposit. Commissions, spreads, interest, platform fees, dividend adjustments, variation margin and other charges may apply.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Risk warning:",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "This website is for general information only. It is not financial advice, does not take into account your objectives, financial situation or needs, and is not an offer or solicitation to trade. It is not intended for any person in a jurisdiction where its use would be contrary to local law. You access this website on your own initiative and are responsible for complying with local laws.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "General information:",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "ZERO Markets is a trading name used by separate legal entities in different jurisdictions. Your service provider and counterparty is the entity named in your client agreement. Unless your client agreement states otherwise, accounts opened through this website are provided by Zero Markets LLC. Please read your client agreement and legal documents carefully before trading, so you understand which entity you are contracting with, how it is regulated and which protections apply. If anything is unclear, contact us before you trade.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Your service provider:",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "The entities below are listed for information only. This does not mean you are, or will become, a client of any of them, and one entity's licence does not extend to another. Each entity provides services only within the scope of its own licence or registration. Clients of Zero Markets LLC do not have access to the regulatory protections, dispute resolution schemes or compensation arrangements available to clients of the other entities, including those in Australia and New Zealand.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Group entities:",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "(ABN 94 125 113 117, AFSL 313016) is authorised and regulated by ASIC and offers derivatives only to residents of Australia.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Zero Markets Australia Pty Ltd",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "(NZBN 9429046269300, FSP 569807) is licensed and regulated by the FMA and offers derivatives only to residents of New Zealand.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Zero Markets (NZ) Limited",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "is licensed as an Investment Dealer by the Financial Services Commission of Mauritius (Licence No. GB21026308).",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Zero Financial Ltd",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] mb-2 text-(--ZERO-Gray-400) sm:mb-4",
+                  "text": "is incorporated in St. Vincent and the Grenadines (registration number 503 LLC 2020) and does not hold a licence from any of the regulators named above.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Zero Markets LLC",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "class": "text-[12px] leading-[1.2] md:text-[14px] text-(--ZERO-Gray-400)",
+                  "text": "We do not accept residents of Canada, the United States, European Union Member States, Malaysia, Indonesia or Thailand, or of jurisdictions subject to FATF high-risk measures or international sanctions, including Afghanistan, Cuba, Iraq, Iran, Liberia, Libya, Myanmar, North Korea, Palestine, Russia, Somalia, Sudan, Syria and Yemen.",
+                  "children": [
+                    {
+                      "tag": "strong",
+                      "class": "font-bold",
+                      "text": "Restricted jurisdictions:",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

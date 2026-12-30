@@ -1,0 +1,482 @@
+[
+  {
+    "region": "Desktop navbar",
+    "name": "desktop-closed",
+    "x": 0,
+    "y": 0,
+    "width": 1440,
+    "height": 88,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 126720,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Mobile navbar",
+    "name": "mobile-closed",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 64,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 24960,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop Trading",
+    "name": "desktop-trading",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 454,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 617440,
+    "different": 1,
+    "noticeable": 0,
+    "exactMatchPercent": 99.99983804094325
+  },
+  {
+    "region": "Desktop Platforms",
+    "name": "desktop-platforms",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 420,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 571200,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop Pricing",
+    "name": "desktop-pricing",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 290,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 394400,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop Accounts",
+    "name": "desktop-accounts",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 350,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 476000,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop Support",
+    "name": "desktop-support",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 312,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 424320,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop About",
+    "name": "desktop-about",
+    "x": 40,
+    "y": 8,
+    "width": 1360,
+    "height": 332,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 451520,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop languages",
+    "name": "desktop-locale",
+    "x": 1070,
+    "y": 92,
+    "width": 330,
+    "height": 130,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 42900,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Mobile menu",
+    "name": "mobile-menu",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 329160,
+    "different": 370,
+    "noticeable": 15,
+    "exactMatchPercent": 99.8875926601045
+  },
+  {
+    "region": "Mobile Trading",
+    "name": "mobile-trading",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 329160,
+    "different": 370,
+    "noticeable": 22,
+    "exactMatchPercent": 99.8875926601045
+  },
+  {
+    "region": "Mobile languages",
+    "name": "mobile-locale",
+    "x": 0,
+    "y": 0,
+    "width": 390,
+    "height": 844,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 329160,
+    "different": 908,
+    "noticeable": 30,
+    "exactMatchPercent": 99.72414631182403
+  },
+  {
+    "region": "Desktop hero",
+    "name": "desktop-closed",
+    "x": 40,
+    "y": 108,
+    "width": 1360,
+    "height": 638,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 867680,
+    "different": 758,
+    "noticeable": 0,
+    "exactMatchPercent": 99.91264060483127
+  },
+  {
+    "region": "Mobile hero",
+    "name": "mobile-closed",
+    "x": 44,
+    "y": 84,
+    "width": 302,
+    "height": 480,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 144960,
+    "different": 6797,
+    "noticeable": 251,
+    "exactMatchPercent": 95.31112030905076
+  },
+  {
+    "region": "Desktop review strip",
+    "name": "desktop-closed",
+    "x": 40,
+    "y": 762,
+    "width": 1360,
+    "height": 64,
+    "originalSize": [
+      1440,
+      900
+    ],
+    "cloneSize": [
+      1440,
+      900
+    ],
+    "pixels": 87040,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Mobile review strip",
+    "name": "mobile-closed",
+    "x": 44,
+    "y": 580,
+    "width": 302,
+    "height": 104,
+    "originalSize": [
+      390,
+      844
+    ],
+    "cloneSize": [
+      390,
+      844
+    ],
+    "pixels": 31408,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Desktop feature grid",
+    "name": "desktop-features",
+    "x": 0,
+    "y": 0,
+    "width": 1360,
+    "height": 349,
+    "originalSize": [
+      1360,
+      349
+    ],
+    "cloneSize": [
+      1360,
+      349
+    ],
+    "pixels": 474640,
+    "different": 152229,
+    "noticeable": 1151,
+    "exactMatchPercent": 67.92748188100455
+  },
+  {
+    "region": "Mobile feature grid",
+    "name": "mobile-features",
+    "x": 0,
+    "y": 0,
+    "width": 302,
+    "height": 840,
+    "originalSize": [
+      302,
+      840
+    ],
+    "cloneSize": [
+      302,
+      840
+    ],
+    "pixels": 253680,
+    "different": 153010,
+    "noticeable": 895,
+    "exactMatchPercent": 39.6838536739199
+  },
+  {
+    "region": "Desktop market tabs",
+    "name": "desktop-markets",
+    "x": 0,
+    "y": 0,
+    "width": 1416,
+    "height": 1010,
+    "originalSize": [
+      1416,
+      1010
+    ],
+    "cloneSize": [
+      1416,
+      1010
+    ],
+    "pixels": 1430160,
+    "different": 425,
+    "noticeable": 0,
+    "exactMatchPercent": 99.97028304525368
+  },
+  {
+    "region": "Mobile market tabs",
+    "name": "mobile-markets",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 1019,
+    "originalSize": [
+      358,
+      1019
+    ],
+    "cloneSize": [
+      358,
+      1019
+    ],
+    "pixels": 364802,
+    "different": 14909,
+    "noticeable": 3711,
+    "exactMatchPercent": 95.91312547628577
+  },
+  {
+    "region": "Desktop signup guide",
+    "name": "desktop-signup",
+    "x": 0,
+    "y": 0,
+    "width": 1416,
+    "height": 637,
+    "originalSize": [
+      1416,
+      637
+    ],
+    "cloneSize": [
+      1416,
+      637
+    ],
+    "pixels": 901992,
+    "different": 81,
+    "noticeable": 0,
+    "exactMatchPercent": 99.99101987600777
+  },
+  {
+    "region": "Mobile signup guide",
+    "name": "mobile-signup",
+    "x": 0,
+    "y": 0,
+    "width": 358,
+    "height": 1927,
+    "originalSize": [
+      358,
+      1927
+    ],
+    "cloneSize": [
+      358,
+      1927
+    ],
+    "pixels": 689866,
+    "different": 97907,
+    "noticeable": 8719,
+    "exactMatchPercent": 85.80782354834126
+  },
+  {
+    "region": "Desktop funding",
+    "name": "desktop-funding",
+    "x": 0,
+    "y": 0,
+    "width": 1360,
+    "height": 407,
+    "originalSize": [
+      1360,
+      407
+    ],
+    "cloneSize": [
+      1360,
+      407
+    ],
+    "pixels": 553520,
+    "different": 0,
+    "noticeable": 0,
+    "exactMatchPercent": 100
+  },
+  {
+    "region": "Mobile funding",
+    "name": "mobile-funding",
+    "x": 0,
+    "y": 0,
+    "width": 302,
+    "height": 350,
+    "originalSize": [
+      302,
+      350
+    ],
+    "cloneSize": [
+      302,
+      407
+    ],
+    "pixels": 105700,
+    "different": 102642,
+    "noticeable": 32045,
+    "exactMatchPercent": 2.893093661305579
+  }
+]
